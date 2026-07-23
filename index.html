@@ -616,9 +616,15 @@
 
         .hero-marquee {
             display: flex;
-            gap: 4vw;
             width: max-content;
-            animation: marquee-scroll 14s linear infinite;
+            animation: marquee-scroll 22s linear infinite;
+            will-change: transform;
+        }
+
+        .hero-marquee-track {
+            display: flex;
+            gap: 4vw;
+            padding-right: 4vw;
         }
 
         .hero-marquee-wrapper:hover .hero-marquee {
@@ -2566,11 +2572,18 @@
                 <!-- Marquee name loop -->
                 <div class="hero-marquee-wrapper">
                     <div class="hero-marquee">
-                        <span>Amedée Dzessou</span>
-                        <span aria-hidden="true">Amedée Dzessou</span>
-                        <span aria-hidden="true">Amedée Dzessou</span>
-                        <span aria-hidden="true">Amedée Dzessou</span>
-                        <span aria-hidden="true">Amedée Dzessou</span>
+                        <div class="hero-marquee-track">
+                            <span>Amedée Dzessou</span>
+                            <span>Amedée Dzessou</span>
+                            <span>Amedée Dzessou</span>
+                            <span>Amedée Dzessou</span>
+                        </div>
+                        <div class="hero-marquee-track" aria-hidden="true">
+                            <span>Amedée Dzessou</span>
+                            <span>Amedée Dzessou</span>
+                            <span>Amedée Dzessou</span>
+                            <span>Amedée Dzessou</span>
+                        </div>
                     </div>
                 </div>
 
