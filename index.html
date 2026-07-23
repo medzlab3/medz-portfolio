@@ -1,0 +1,4111 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ============================================
+         SEO BASIQUE
+    ============================================ -->
+    <title>Medz — Art Director | Brand Identity</title>
+    <meta name="description"
+        content="Amedée Dzessou, Art Director spécialisé en identité de marque. Lomé, Togo. Stratégique, visuel, culturellement ancré.">
+    <meta name="keywords"
+        content="Art Director, Brand Identity, Identité de marque, Lomé, Togo, Directeur Artistique, Logo, Design graphique, Maono, Amedée Dzessou, Medz">
+    <meta name="author" content="Amedée Dzessou">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://medz.design/">
+
+    <!-- ============================================
+         OPEN GRAPH — Aperçu quand tu partages le lien
+         (LinkedIn, Facebook, WhatsApp, iMessage...)
+    ============================================ -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://medz.design/">
+    <meta property="og:title" content="Medz — Art Director | Brand Identity">
+    <meta property="og:description"
+        content="Je ne dessine pas des logos. Je construis des identités. Art Director basé à Lomé, Togo.">
+    <meta property="og:image" content="https://medz.design/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:site_name" content="Medz Portfolio">
+
+    <!-- ============================================
+         TWITTER / X CARD
+    ============================================ -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Medz — Art Director | Brand Identity">
+    <meta name="twitter:description" content="Je ne dessine pas des logos. Je construis des identités.">
+    <meta name="twitter:image" content="https://medz.design/og-image.jpg">
+
+    <!-- ============================================
+         FAVICON
+    ============================================ -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#FFC100">
+
+    <!-- ============================================
+         DONNÉES STRUCTURÉES — Google rich results
+    ============================================ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Amedée Dzessou",
+      "alternateName": "Medz",
+      "jobTitle": "Art Director",
+      "description": "Art Director spécialisé en identité de marque, basé à Lomé, Togo.",
+      "url": "https://medz.design",
+      "image": "https://medz.design/og-image.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lomé",
+        "addressCountry": "TG"
+      },
+      "sameAs": [
+        "https://www.behance.net/iamdka1",
+        "https://www.linkedin.com/in/iamdka1/",
+        "https://www.instagram.com/iam_dka1/",
+        "https://www.tiktok.com/@iam_dka1",
+        "https://www.facebook.com/iamdka1"
+      ],
+      "knowsAbout": [
+        "Brand Identity",
+        "Art Direction",
+        "Visual Systems",
+        "Social Media Design"
+      ]
+    }
+    </script>
+
+    <!-- ============================================
+         PERFORMANCE — Préchargement des fonts
+    ============================================ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <style>
+        @font-face {
+            font-family: 'Coliner';
+            src: url('./fonts/ColinerLight-xR485.ttf') format('truetype');
+            font-weight: 300;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: 'Coliner';
+            src: url('./fonts/ColinerRegular-OGKqP.ttf') format('truetype');
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: 'Coliner';
+            src: url('./fonts/ColinerMedium-E46re.ttf') format('truetype');
+            font-weight: 500;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: 'Coliner';
+            src: url('./fonts/ColinerSemibold-WpAoA.ttf') format('truetype');
+            font-weight: 600;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: 'Coliner';
+            src: url('./fonts/ColinerBold-aYDP5.ttf') format('truetype');
+            font-weight: 700;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: 'Coliner';
+            src: url('./fonts/ColinerExtrabold-e9yM3.ttf') format('truetype');
+            font-weight: 800;
+            font-style: normal;
+        }
+
+        :root {
+            --c-accent: #FFC100;
+            --c-bg: #0D0D0D;
+            --c-surface: #141414;
+            --c-text-primary: #F0F0F0;
+            --c-text-muted: #888888;
+            --c-border: #222222;
+
+            --f-display: 'Coliner', sans-serif;
+            --f-body: 'Coliner', sans-serif;
+
+            --transition-fast: 0.2s ease;
+            --transition-base: 0.35s ease;
+            --transition-slow: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            --transition-reveal: 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            cursor: none;
+        }
+
+        body {
+            background-color: var(--c-bg);
+            color: var(--c-text-primary);
+            font-family: var(--f-body);
+            font-size: 16px;
+            line-height: 1.6;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body.modal-open {
+            overflow: hidden;
+        }
+
+        ::selection {
+            background-color: var(--c-accent);
+            color: var(--c-bg);
+        }
+
+        /* Preloader */
+        .preloader {
+            position: fixed;
+            inset: 0;
+            background: #0D0D0D;
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .preloader.hidden {
+            opacity: 0;
+            transform: translateY(-100%);
+            pointer-events: none;
+        }
+
+        .preloader-name {
+            font-family: var(--f-display);
+            font-size: clamp(3rem, 10vw, 8rem);
+            font-weight: 800;
+            color: #F0F0F0;
+            letter-spacing: -0.02em;
+            opacity: 0;
+            animation: fadeInName 0.4s ease 0.3s forwards;
+        }
+
+        .preloader-counter {
+            font-family: var(--f-display);
+            font-size: clamp(0.8rem, 1.5vw, 1rem);
+            color: #FFC100;
+            letter-spacing: 0.2em;
+            position: absolute;
+            bottom: 3rem;
+            right: 6vw;
+        }
+
+        .preloader-bar {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: #222222;
+        }
+
+        .preloader-bar-fill {
+            height: 100%;
+            width: 0%;
+            background: #FFC100;
+            transition: width 0.05s linear;
+        }
+
+        @keyframes fadeInName {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Global Transitions & Reveals */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity var(--transition-reveal),
+                transform var(--transition-reveal);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .overlay {
+            position: fixed;
+            inset: 0;
+            background: #0D0D0D;
+            z-index: 100;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(30px);
+            transition: opacity var(--transition-slow),
+                transform var(--transition-slow);
+        }
+
+        .overlay.open {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
+
+        .grain {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.03;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+
+        * {
+            cursor: none;
+        }
+
+        .cursor-dot {
+            position: fixed;
+            width: 6px;
+            height: 6px;
+            background: #FFC100;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 10000;
+            transform: translate(-50%, -50%);
+            transition: transform 0.1s ease, opacity 0.2s ease;
+        }
+
+        .cursor-follower {
+            position: fixed;
+            width: 32px;
+            height: 32px;
+            border: 1px solid rgba(255, 193, 0, 0.4);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            transform: translate(-50%, -50%);
+            transition: transform 0.12s ease, width 0.3s ease, height 0.3s ease,
+                background 0.3s ease, border-color 0.3s ease;
+        }
+
+        .cursor-dot.hover {
+            transform: translate(-50%, -50%) scale(0);
+            opacity: 0;
+        }
+
+        .cursor-follower.hover {
+            width: 56px;
+            height: 56px;
+            background: rgba(255, 193, 0, 0.08);
+            border-color: rgba(255, 193, 0, 0.8);
+        }
+
+        .cursor-follower.hover-project::after {
+            content: 'Voir';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 0.6rem;
+            color: #FFC100;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: var(--f-display);
+            font-weight: 700;
+            line-height: 1.1;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 5vw;
+        }
+
+        section {
+            padding: 15vh 0;
+        }
+
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 100;
+            padding: 1.2rem 6vw;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: background 0.3s ease, border-color 0.3s ease, backdrop-filter 0.3s ease;
+            border-bottom: 1px solid transparent;
+        }
+
+        header.scrolled {
+            background: rgba(13, 13, 13, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid #222222;
+        }
+
+        header.overlay-active {
+            background: transparent !important;
+            backdrop-filter: none !important;
+            -webkit-backdrop-filter: none !important;
+            border-bottom: 1px solid transparent !important;
+        }
+
+        .logo {
+            position: relative;
+            display: inline-block;
+            font-family: var(--f-display);
+            color: #ffffff;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .logo::before,
+        .logo::after {
+            content: 'Medz';
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0;
+            transition: opacity 0.1s ease;
+        }
+
+        .logo::before {
+            color: #FFC100;
+            clip-path: polygon(0 0, 100% 0, 100% 45%, 0 45%);
+        }
+
+        .logo::after {
+            color: #F0F0F0;
+            clip-path: polygon(0 55%, 100% 55%, 100% 100%, 0 100%);
+        }
+
+        .logo:hover::before,
+        .logo:hover::after {
+            opacity: 1;
+            animation: glitch 0.4s ease forwards;
+        }
+
+        @keyframes glitch {
+            0% {
+                transform: translateX(0);
+            }
+
+            20% {
+                transform: translateX(-3px);
+            }
+
+            40% {
+                transform: translateX(3px);
+            }
+
+            60% {
+                transform: translateX(-2px);
+            }
+
+            80% {
+                transform: translateX(2px);
+            }
+
+            100% {
+                transform: translateX(0);
+                opacity: 0;
+            }
+        }
+
+        header nav {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .nav-link,
+        .manifeste-trigger,
+        .lang-toggle {
+            font-family: var(--f-body);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #888888;
+            background: none;
+            border: none;
+            padding: 0;
+            transition: color 0.2s ease;
+            position: relative;
+        }
+
+        .nav-link:hover,
+        .manifeste-trigger:hover,
+        .lang-toggle:hover {
+            color: #F0F0F0;
+        }
+
+        .nav-link.active {
+            color: #FFC100;
+        }
+
+        header nav a,
+        header nav button {
+            position: relative;
+            padding-bottom: 4px;
+        }
+
+        header nav a::after,
+        header nav button::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0%;
+            height: 1px;
+            background: #FFC100;
+            transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        header nav a:hover::after,
+        header nav button:hover::after,
+        header nav a.active::after {
+            width: 100%;
+        }
+
+        .nav-divider {
+            width: 1px;
+            height: 14px;
+            background-color: #222222;
+        }
+
+        .nav-close-btn {
+            background: none;
+            border: none;
+            color: var(--c-text-muted);
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            cursor: pointer;
+            display: none;
+            transition: color 0.3s;
+            font-family: var(--f-display);
+            font-weight: 600;
+            margin-left: auto;
+        }
+
+        .nav-close-btn:hover {
+            color: var(--c-accent);
+        }
+
+        .overlay-active nav {
+            display: none;
+        }
+
+        .overlay-active .nav-close-btn {
+            display: block;
+        }
+
+        #main-portfolio {
+            transition: opacity 0.6s cubic-bezier(0.77, 0, 0.175, 1), transform 0.6s cubic-bezier(0.77, 0, 0.175, 1);
+        }
+
+        #main-portfolio.fade-out {
+            opacity: 0;
+            transform: scale(0.95);
+            pointer-events: none;
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            width: 100vw;
+            height: 300vh;
+            overflow: visible;
+            padding: 0;
+        }
+
+        .hero-sticky {
+            position: sticky;
+            top: 0;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Background sequence canvas */
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+        }
+
+        #hero-canvas {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            display: block;
+            filter: grayscale(20%);
+        }
+
+        /* Dark gradient overlay — heavier at bottom, lighter at top */
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom,
+                    rgba(13, 13, 13, 0.35) 0%,
+                    rgba(13, 13, 13, 0.55) 50%,
+                    rgba(13, 13, 13, 0.85) 100%);
+        }
+
+        /* Marquee wrapper — vertically centered */
+        .hero-marquee-wrapper {
+            position: absolute;
+            width: 100%;
+            overflow: hidden;
+            top: 50%;
+            transform: translateY(-50%);
+            pointer-events: auto;
+            z-index: 1;
+        }
+
+        .hero-marquee {
+            display: flex;
+            gap: 4vw;
+            width: max-content;
+            animation: marquee-scroll 14s linear infinite;
+        }
+
+        .hero-marquee-wrapper:hover .hero-marquee {
+            animation-play-state: paused;
+        }
+
+        .hero-marquee span {
+            font-family: var(--f-display);
+            font-size: clamp(5rem, 12vw, 11rem);
+            font-weight: 800;
+            color: transparent;
+            -webkit-text-stroke: 1.5px rgba(255, 193, 0, 0.6);
+            white-space: nowrap;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+            user-select: none;
+        }
+
+        /* Every other span: filled white for rhythm */
+        .hero-marquee span:nth-child(even) {
+            color: rgba(240, 240, 240, 0.08);
+            -webkit-text-stroke: 1.5px rgba(255, 193, 0, 0.3);
+        }
+
+        @keyframes marquee-scroll {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* Meta block — bottom left */
+        .hero-meta {
+            position: absolute;
+            bottom: 6vh;
+            left: 6vw;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .hero-title {
+            font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+            color: #F0F0F0;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            font-weight: 400;
+            margin: 0;
+        }
+
+        .hero-location {
+            font-size: 0.8rem;
+            color: #888;
+            letter-spacing: 0.1em;
+            margin: 0;
+        }
+
+        .hero-cta {
+            margin-top: 1rem;
+            display: inline-block;
+            padding: 0.7rem 1.6rem;
+            border: 1px solid #FFC100;
+            color: #FFC100;
+            font-size: 0.8rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            text-decoration: none;
+            transition: background 0.2s ease, color 0.2s ease;
+            width: fit-content;
+        }
+
+        .hero-cta:hover {
+            background: #FFC100;
+            color: #111;
+        }
+
+        /* About Scrolly */
+        .about-wrapper {
+            position: relative;
+            padding: 0;
+            min-height: 500vh;
+        }
+
+        .about-sticky {
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            background-color: var(--c-surface);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: start;
+            gap: 4vw;
+            width: 100%;
+        }
+
+        .about-text-block {
+            align-self: flex-start;
+            padding-top: 0;
+            margin-top: 0;
+            position: relative;
+            top: 0;
+            height: 350px;
+        }
+
+        .about-phrase {
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.5s ease, transform 0.5s ease;
+            pointer-events: none;
+            font-size: clamp(1.6rem, 3vw, 2.4rem);
+            line-height: 1.25;
+            font-family: var(--f-display);
+            color: var(--c-text-primary);
+            font-weight: 700;
+            max-width: 800px;
+        }
+
+        .about-phrase.active {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+
+        .about-phrase.exit {
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+
+        .about-cta {
+            position: absolute;
+            top: 100%;
+            margin-top: 1rem;
+            display: inline-block;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: opacity 0.4s ease 0.3s, transform 0.4s ease 0.3s;
+            pointer-events: none;
+        }
+
+        .about-phrase:last-child.active~.about-cta,
+        .about-cta.visible {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+
+        .about-manifesto-btn {
+            width: fit-content;
+            padding: 0.8rem 1.8rem;
+            border: 1px solid var(--c-accent);
+            color: var(--c-accent);
+            background: transparent;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            cursor: pointer;
+            transition: background 0.3s ease, color 0.3s ease;
+        }
+
+        .about-manifesto-btn:hover {
+            background: var(--c-accent);
+            color: var(--c-bg);
+        }
+
+        .about-stats {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--c-border);
+        }
+
+        .stat {
+            display: flex;
+            align-items: baseline;
+            gap: 2rem;
+        }
+
+        .stat-num {
+            font-family: var(--f-display);
+            font-size: clamp(3rem, 5vw, 4.5rem);
+            color: var(--c-accent);
+            font-weight: 700;
+            line-height: 1;
+            min-width: 80px;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            color: var(--c-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 1024px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+            }
+
+            .about-phrase {
+                position: relative;
+                opacity: 1;
+                transform: none;
+                margin-bottom: 2rem;
+                pointer-events: auto;
+            }
+
+            .about-phrase.exit {
+                opacity: 1;
+                transform: none;
+            }
+
+            .about-text-block {
+                height: auto;
+                min-height: auto;
+            }
+
+            .about-cta {
+                position: relative;
+                top: 0;
+                opacity: 1;
+                transform: none;
+                margin-top: 1rem;
+                pointer-events: auto;
+            }
+        }
+
+        /* MANIFESTO OVERLAY */
+        .manifesto-overlay {
+            position: fixed;
+            inset: 0;
+            background: #0D0D0D;
+            z-index: 100;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.5s ease;
+        }
+
+        .manifesto-overlay.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        /* SCROLL CONTAINER */
+        .manifesto-scroll-container {
+            height: 100vh;
+            overflow-y: scroll;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            padding: 0 6vw;
+            scroll-snap-type: y mandatory;
+
+            /* Cache la scrollbar */
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+
+        .manifesto-scroll-container::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* BLOCS */
+        .manifesto-block {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 8rem 0;
+            max-width: 680px;
+            margin: 0 auto;
+            scroll-snap-align: center;
+            scroll-snap-stop: always;
+            will-change: filter, opacity, transform;
+        }
+
+        .manifesto-block:first-of-type,
+        .manifesto-block:last-of-type {
+            min-height: 100vh;
+        }
+
+        /* Label section */
+        .manifesto-label {
+            font-size: 0.7rem;
+            color: #FFC100;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            display: block;
+        }
+
+        /* Grande croyance */
+        .manifesto-belief {
+            font-family: var(--f-display);
+            font-size: clamp(2rem, 4.5vw, 3.5rem);
+            font-weight: 800;
+            color: #F0F0F0;
+            line-height: 1.2;
+            margin: 0 0 2rem 0;
+            letter-spacing: -0.02em;
+        }
+
+        /* Corps de texte */
+        .manifesto-body {
+            font-size: clamp(0.9rem, 1.3vw, 1.05rem);
+            color: #888;
+            line-height: 1.8;
+            margin: 0;
+            max-width: 520px;
+        }
+
+        /* Opening */
+        .manifesto-opening {
+            font-family: var(--f-display);
+            font-size: clamp(1.8rem, 3.5vw, 3rem);
+            font-weight: 700;
+            color: #F0F0F0;
+            line-height: 1.3;
+            font-style: normal;
+        }
+
+        .manifesto-opening em {
+            font-style: italic;
+            color: #FFC100;
+        }
+
+        /* Timeline */
+        .manifesto-timeline {
+            margin-top: 3rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            border-left: 1px solid #222222;
+            padding-left: 1.5rem;
+        }
+
+        .manifesto-timeline-item {
+            display: flex;
+            gap: 2rem;
+            align-items: baseline;
+        }
+
+        .tl-year {
+            font-size: 0.75rem;
+            color: #FFC100;
+            letter-spacing: 0.1em;
+            min-width: 60px;
+            font-family: var(--f-display);
+            font-weight: 600;
+        }
+
+        .tl-label {
+            font-size: 0.8rem;
+            color: #555;
+            letter-spacing: 0.05em;
+        }
+
+        /* Closing */
+        .manifesto-closing {
+            min-height: 60vh;
+            text-align: center;
+            align-items: center;
+        }
+
+        .manifesto-closing-line {
+            font-family: var(--f-display);
+            font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+            font-weight: 700;
+            color: #F0F0F0;
+            line-height: 1.3;
+            margin-bottom: 2.5rem;
+        }
+
+        .manifesto-closing-line em {
+            color: #FFC100;
+            font-style: italic;
+        }
+
+        .manifesto-contact-link {
+            font-size: 0.85rem;
+            color: #555;
+            letter-spacing: 0.1em;
+            text-decoration: none;
+            text-transform: lowercase;
+            transition: color 0.2s ease;
+        }
+
+        .manifesto-contact-link:hover {
+            color: #FFC100;
+        }
+
+        /* CLOSE BUTTON */
+        .manifesto-close {
+            position: fixed;
+            top: 2rem;
+            right: 2.5rem;
+            background: none;
+            border: none;
+            color: #555;
+            font-size: 1.1rem;
+            cursor: pointer;
+            z-index: 110;
+            transition: color 0.2s ease;
+        }
+
+        .manifesto-close:hover {
+            color: #FFC100;
+        }
+
+        /* SCROLL INDICATOR */
+        .manifesto-indicator {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            color: #555;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            pointer-events: none;
+            transition: opacity 0.4s ease, transform 0.4s ease;
+            z-index: 105;
+        }
+
+        .manifesto-indicator.hidden {
+            opacity: 0;
+            transform: translate(-50%, 20px);
+        }
+
+        .indicator-arrow {
+            width: 1px;
+            height: 40px;
+            background: linear-gradient(to bottom, transparent, #FFC100, transparent);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .indicator-arrow::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #FFC100;
+            animation: arrow-anim 2s infinite ease-in-out;
+        }
+
+        @keyframes arrow-anim {
+            0% {
+                transform: translateY(-100%);
+            }
+
+            100% {
+                transform: translateY(100%);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .manifesto-block {
+                min-height: 70vh;
+                padding: 4rem 0;
+            }
+
+            .manifesto-belief {
+                font-size: clamp(1.6rem, 7vw, 2.2rem);
+            }
+
+            .manifesto-scroll-container {
+                padding: 0 5vw;
+            }
+        }
+
+        /* Work */
+        .projects-wrapper {
+            position: relative;
+            padding: 0;
+        }
+
+        .work {
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0;
+        }
+
+        .work .container {
+            position: absolute;
+            top: 15vh;
+            left: 0;
+            width: 100%;
+        }
+
+        .section-title {
+            width: 100%;
+            font-size: clamp(0.75rem, 1vw, 0.85rem);
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--c-text-muted);
+            margin-bottom: 6rem;
+            border-bottom: 1px solid #222;
+            padding-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            font-weight: 600;
+        }
+
+        .section-title::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background-color: var(--c-accent);
+            margin-right: 1rem;
+            border-radius: 50%;
+        }
+
+        .accent {
+            color: var(--c-accent);
+        }
+
+        .work-strip {
+            display: flex;
+            gap: 4rem;
+            padding: 0 5vw;
+            width: max-content;
+            will-change: transform;
+            transition: transform 0.05s linear;
+            align-items: center;
+        }
+
+        .horizontal-scroll-wrapper {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+            margin-top: 10vh;
+        }
+
+        .project-card {
+            position: relative;
+            display: block;
+            overflow: hidden;
+            width: clamp(300px, 35vw, 500px);
+            flex-shrink: 0;
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+        }
+
+        .project-card::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0%;
+            height: 2px;
+            background: #FFC100;
+            transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 2;
+        }
+
+        .project-card:hover::before {
+            width: 100%;
+        }
+
+        .project-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(255, 193, 0, 0.04);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .project-card:hover::after {
+            opacity: 1;
+        }
+
+        .project-card-content {
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative;
+            z-index: 2;
+        }
+
+        .project-card:hover .project-card-content {
+            transform: translateY(-4px);
+        }
+
+        .project-number {
+            font-size: 0.7rem;
+            color: #FFC100;
+            letter-spacing: 0.2em;
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            z-index: 3;
+            opacity: 0;
+            transform: translateY(6px);
+            transition: opacity 0.3s ease 0.1s, transform 0.3s ease 0.1s;
+        }
+
+        .project-card:hover .project-number {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .project-visual {
+            background-color: var(--c-surface);
+            aspect-ratio: 1/1;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--c-border);
+            transition: border-color 0.6s ease;
+        }
+
+        .project-visual picture,
+        .project-visual img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            object-position: center;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .project-card:hover .project-visual img {
+            transform: scale(1.05);
+        }
+
+        .visual-placeholder {
+            font-family: var(--f-display);
+            font-size: clamp(6rem, 10vw, 12rem);
+            color: var(--c-bg);
+            opacity: 0.5;
+            transition: color 0.6s ease, transform 0.6s ease;
+            font-weight: 800;
+        }
+
+        .project-info {
+            padding: 1.5rem 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.6s ease;
+        }
+
+        .project-name {
+            font-size: 1.5rem;
+            font-weight: 600;
+            font-family: var(--f-display);
+        }
+
+        .project-meta {
+            font-size: 0.85rem;
+            color: var(--c-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .project-card:hover {
+            transform: translateY(-15px);
+        }
+
+        .project-card:hover .project-visual {
+            border-color: var(--c-accent);
+        }
+
+        .project-card:hover .visual-placeholder {
+            color: var(--c-accent);
+            transform: scale(1.05);
+            opacity: 1;
+        }
+
+        .project-card:hover .project-info {
+            border-color: var(--c-accent);
+        }
+
+        .share-btn {
+            background: none;
+            border: none;
+            color: var(--c-text-muted);
+            cursor: pointer;
+            padding: 0.5rem;
+            transition: color 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .share-btn:hover {
+            color: var(--c-accent);
+        }
+
+        /* Share Modal */
+        .share-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: rgba(13, 13, 13, 0.8);
+            backdrop-filter: blur(10px);
+            z-index: 3000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+        }
+
+        .share-modal.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .share-modal-content {
+            background-color: var(--c-surface);
+            padding: 3rem;
+            border: 1px solid var(--c-border);
+            width: 90%;
+            max-width: 400px;
+            position: relative;
+            transform: translateY(20px);
+            transition: transform 0.4s ease;
+        }
+
+        .share-modal.active .share-modal-content {
+            transform: translateY(0);
+        }
+
+        .share-close-btn {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            background: none;
+            border: none;
+            color: var(--c-text-muted);
+            font-size: 1.25rem;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .share-close-btn:hover {
+            color: var(--c-accent);
+        }
+
+        .share-title {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .share-links {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .share-link {
+            background: none;
+            border: 1px solid var(--c-border);
+            color: var(--c-text-primary);
+            padding: 1rem;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-family: var(--f-display);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .share-link:hover {
+            border-color: var(--c-accent);
+            color: var(--c-accent);
+        }
+
+        .copy-link-btn {
+            width: 100%;
+            padding: 1rem;
+            background-color: var(--c-accent);
+            color: var(--c-bg);
+            border: none;
+            font-family: var(--f-display);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .copy-link-btn:hover {
+            background-color: #e6ae00;
+        }
+
+        /* Expertise */
+        .expertise {
+            background-color: var(--c-bg);
+            padding: 15vh 0;
+        }
+
+        .services-list {
+            list-style: none;
+            border-top: 1px solid var(--c-border);
+        }
+
+        .services-list li {
+            font-family: var(--f-display);
+            font-size: clamp(2rem, 5vw, 4.5rem);
+            padding: 2.5rem 0;
+            border-bottom: 1px solid var(--c-border);
+            text-transform: uppercase;
+            transition: color 0.4s ease, padding-left 0.4s ease;
+            position: relative;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        .services-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 0;
+            height: 4px;
+            background-color: var(--c-accent);
+            transition: width 0.4s ease;
+        }
+
+        .services-list li:hover {
+            color: var(--c-accent);
+            padding-left: 4rem;
+        }
+
+        .services-list li:hover::before {
+            width: 2.5rem;
+        }
+
+        /* Testimonials Section */
+        .testimonials-section {
+            position: relative;
+            padding: 10rem 6vw 4rem;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        .testimonials-center-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            z-index: 10;
+            pointer-events: none;
+            width: 100%;
+        }
+
+        .testimonials-center-text h3 {
+            font-family: var(--f-display);
+            font-size: clamp(3rem, 6vw, 5.5rem);
+            font-weight: 800;
+            color: #F0F0F0;
+            margin: 0;
+            line-height: 1.1;
+        }
+
+        /* Le champ où flottent les cartes */
+        .testimonials-field {
+            position: relative;
+            width: 100%;
+            height: 85vh;
+            min-height: 600px;
+            overflow: visible;
+        }
+
+        /* Cartes */
+        .testimonial-card {
+            position: absolute;
+            width: clamp(260px, 20vw, 320px);
+            background: #141414;
+            border: 1px solid #222;
+            padding: 2rem;
+            cursor: grab;
+            user-select: none;
+            will-change: transform;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+            z-index: 5;
+        }
+
+        .testimonial-card.dragging {
+            cursor: grabbing;
+            z-index: 50 !important;
+        }
+
+        .testimonial-card:hover {
+            border-color: rgba(255, 193, 0, 0.4);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        .testimonial-card.selected {
+            border-color: #FFC100;
+            z-index: 10;
+        }
+
+        .card-quote {
+            font-size: 0.85rem;
+            color: #F0F0F0;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+
+            /* Tronquer si trop long */
+            display: -webkit-box;
+            -webkit-line-clamp: 4;
+            line-clamp: 4;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .card-name {
+            display: block;
+            font-size: 0.8rem;
+            color: #FFC100;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.2rem;
+        }
+
+        .card-role {
+            display: block;
+            font-size: 0.7rem;
+            color: #555;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        /* Ligne décorative en haut de chaque carte */
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: -1.2rem;
+            left: 1.4rem;
+            font-family: var(--f-display);
+            font-size: 5rem;
+            color: #FFC100;
+            opacity: 0.15;
+            line-height: 1;
+            pointer-events: none;
+        }
+
+        /* OVERLAY */
+        .testimonial-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(13, 13, 13, 0.92);
+            backdrop-filter: blur(8px);
+            z-index: 200;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+        }
+
+        .testimonial-overlay.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .testimonial-overlay-card {
+            max-width: 600px;
+            width: 90%;
+            padding: 3rem;
+            background: #141414;
+            border: 1px solid #222222;
+            position: relative;
+            transform: translateY(20px);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .testimonial-overlay.open .testimonial-overlay-card {
+            transform: translateY(0);
+        }
+
+        .overlay-close {
+            position: absolute;
+            top: 1.2rem;
+            right: 1.2rem;
+            background: none;
+            border: none;
+            color: #555;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: color 0.2s ease;
+        }
+
+        .overlay-close:hover {
+            color: #FFC100;
+        }
+
+        .overlay-quote {
+            font-size: clamp(1.1rem, 2vw, 1.4rem);
+            color: #F0F0F0;
+            line-height: 1.7;
+            font-style: italic;
+            margin-bottom: 2rem;
+            border: none;
+            padding: 0;
+        }
+
+        .overlay-name {
+            display: block;
+            font-size: 0.9rem;
+            color: #FFC100;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+
+        .overlay-role {
+            display: block;
+            font-size: 0.75rem;
+            color: #555;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        /* MOBILE — cards en grille statique, pas de magnétisme */
+        @media (max-width: 768px) {
+            .testimonials-field {
+                height: auto;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 1rem;
+            }
+
+            .testimonial-card {
+                position: relative;
+                left: auto !important;
+                top: auto !important;
+                transform: none !important;
+                width: 100%;
+            }
+        }
+
+        /* Contact */
+        .contact {
+            padding: 15vh 0;
+            background-color: var(--c-bg);
+            text-align: center;
+            border-top: 1px solid var(--c-border);
+        }
+
+        .contact-cta-big {
+            font-family: var(--f-display);
+            font-size: clamp(2.8rem, 7vw, 6rem);
+            font-weight: 800;
+            color: #F0F0F0;
+            line-height: 1;
+            margin-bottom: 5rem;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+
+        .contact-buttons-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+            margin-bottom: 5rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-action-btn {
+            font-family: var(--f-display);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--c-bg);
+            background-color: var(--c-accent);
+            padding: 1.2rem 3rem;
+            border-radius: 0;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            border: 1px solid var(--c-accent);
+        }
+
+        .contact-action-btn:hover {
+            background-color: transparent;
+            color: var(--c-accent);
+            transform: translateY(-5px);
+        }
+
+        .contact-action-btn.whatsapp-btn {
+            background-color: transparent;
+            color: var(--c-text-primary);
+            border-color: var(--c-border);
+        }
+
+        .contact-action-btn.whatsapp-btn:hover {
+            border-color: #25D366;
+            color: #25D366;
+        }
+
+        .contact-socials {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-socials a {
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--c-text-muted);
+            transition: color 0.3s ease;
+        }
+
+        .contact-socials a:hover {
+            color: var(--c-accent);
+        }
+
+        /* Manifesto Closing */
+        .manifesto-closing {
+            padding: 25vh 0 15vh;
+            background-color: var(--c-bg);
+            border-top: none;
+        }
+
+        .manifesto-closing .contact-title {
+            font-size: clamp(2.5rem, 6vw, 5rem);
+            max-width: 1000px;
+            margin: 0 auto 5rem;
+            line-height: 1.1;
+            text-transform: none;
+            font-family: var(--f-display);
+        }
+
+        /* Footer */
+        .site-footer {
+            padding: 4rem 6vw 2.5rem;
+            border-top: 1px solid #222222;
+            margin-top: 8rem;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 3rem;
+        }
+
+        .footer-logo {
+            display: block;
+            font-family: var(--f-display);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            color: #F0F0F0;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-tagline {
+            font-size: 0.8rem;
+            color: #888;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .footer-right {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+        }
+
+        .footer-right a {
+            font-size: 0.85rem;
+            color: #888;
+            text-decoration: none;
+            letter-spacing: 0.05em;
+            transition: color var(--transition-fast);
+        }
+
+        .footer-right a:hover {
+            color: #FFC100;
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: 1.2rem;
+            justify-content: flex-end;
+            flex-wrap: wrap;
+            margin-top: 0.4rem;
+        }
+
+        .footer-socials a {
+            font-size: 0.75rem;
+            color: #555;
+            text-decoration: none;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            transition: color 0.2s ease;
+        }
+
+        .footer-socials a:hover {
+            color: #FFC100;
+        }
+
+        .footer-divider {
+            width: 100%;
+            height: 1px;
+            background: #222222;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.75rem;
+            color: #555;
+            letter-spacing: 0.05em;
+        }
+
+        /* Easter egg subtil — hover sur "Designed & built by Medz" */
+        .footer-credit {
+            transition: color var(--transition-fast);
+        }
+
+        .footer-credit:hover {
+            color: #FFC100;
+            cursor: default;
+        }
+
+        /* Animations */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s ease, transform 1s ease;
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .fade-right {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: opacity 1s ease, transform 1s ease;
+        }
+
+        .fade-right.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        /* Case Study Modal */
+        .case-study-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: var(--c-bg);
+            z-index: 2000;
+            overflow-y: auto;
+            overflow-x: hidden;
+            opacity: 0;
+            transform: translateY(100%);
+            pointer-events: none;
+            transition: opacity 0.6s cubic-bezier(0.77, 0, 0.175, 1), transform 0.6s cubic-bezier(0.77, 0, 0.175, 1);
+        }
+
+        .case-study-modal.active {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+
+        .cs-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 2rem 5vw;
+            display: flex;
+            justify-content: space-between;
+            z-index: 2010;
+            mix-blend-mode: difference;
+        }
+
+        .cs-back {
+            font-family: var(--f-display);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--c-text-muted);
+            transition: color 0.3s;
+            background: none;
+            border: none;
+            font-size: 1rem;
+        }
+
+        .cs-back:hover {
+            color: var(--c-accent);
+        }
+
+        .cs-counter {
+            font-family: var(--f-display);
+            font-weight: 600;
+            color: var(--c-text-muted);
+        }
+
+        .cs-hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding-bottom: 10vh;
+        }
+
+        .cs-title {
+            font-size: clamp(4rem, 10vw, 8rem);
+            text-transform: uppercase;
+            line-height: 0.9;
+            margin-bottom: 2rem;
+        }
+
+        .cs-meta {
+            display: flex;
+            gap: 2rem;
+            color: var(--c-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-size: 0.85rem;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--c-border);
+            padding-bottom: 2rem;
+        }
+
+        .cs-tagline {
+            font-size: clamp(1.5rem, 3vw, 2.5rem);
+            font-family: var(--f-display);
+            font-weight: 500;
+            max-width: 900px;
+        }
+
+        .cs-role {
+            margin-top: 2rem;
+            color: var(--c-accent);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-size: 0.85rem;
+        }
+
+        .cs-section {
+            padding: 10vh 0;
+            border-top: 1px solid var(--c-border);
+        }
+
+        .cs-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--c-accent);
+            margin-bottom: 3rem;
+        }
+
+        .cs-text {
+            font-size: 1.25rem;
+            max-width: 800px;
+            line-height: 1.6;
+        }
+
+        .cs-text p {
+            margin-bottom: 1.5rem;
+        }
+
+        /* CASE STUDY VISUALS */
+        .cs-visuals-container {
+            padding: 5vh 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cs-visual-block {
+            margin: 6rem 0;
+        }
+
+        .cs-visual-label {
+            display: block;
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto 2rem auto;
+            padding: 0 5vw;
+            box-sizing: border-box;
+            font-size: 0.7rem;
+            color: #FFC100;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+        }
+
+        .cs-visual-block picture img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .cs-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            padding: 0;
+        }
+
+        /* Maintain grid width within container */
+        .cs-grid.container {
+            max-width: 1400px;
+            padding: 0 5vw;
+        }
+
+        .cs-grid picture,
+        .cs-grid img {
+            width: 100%;
+            height: auto;
+            display: block;
+            aspect-ratio: 4/3;
+            object-fit: cover;
+            background: #141414;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+        }
+
+        .cs-grid picture:hover img {
+            transform: scale(1.03);
+        }
+
+        .cs-visual-block.single-centered {
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* BEHANCE LINK */
+        .cs-behance-link {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 2.5rem;
+        }
+
+        .cs-behance-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.7rem 1.4rem;
+            border: 1px solid #222222;
+            color: #F0F0F0;
+            text-decoration: none;
+            font-size: 0.8rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+        }
+
+        .cs-behance-btn:hover {
+            border-color: #FFC100;
+            color: #FFC100;
+        }
+
+        .cs-behance-label {
+            font-size: 0.7rem;
+            color: #444;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 768px) {
+            .cs-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .cs-visual-block {
+                margin: 4rem 0;
+            }
+
+            .cs-behance-link {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+        }
+
+        .cs-next {
+            padding: 20vh 0;
+            text-align: center;
+            background-color: var(--c-surface);
+            border-top: 1px solid var(--c-border);
+        }
+
+        .cs-next-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--c-text-muted);
+            margin-bottom: 2rem;
+        }
+
+        .cs-next-title {
+            font-size: clamp(3rem, 8vw, 6rem);
+            font-family: var(--f-display);
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+
+        .cs-next-link:hover .cs-next-title {
+            color: var(--c-accent);
+        }
+
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 40px;
+            height: 40px;
+            background: #141414;
+            border: 1px solid #222222;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #FFC100;
+            font-size: 1rem;
+            cursor: pointer;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(8px);
+            transition: all 0.2s ease;
+            z-index: 89;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
+
+        .back-to-top:hover {
+            background: #FFC100;
+            color: #0D0D0D;
+            border-color: #FFC100;
+        }
+
+        @media (max-width: 1024px) {
+            .block-origin {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+            }
+
+            .origin-timeline {
+                justify-self: start;
+                text-align: left;
+                align-items: flex-start;
+                border-right: none;
+                border-left: 1px solid var(--c-border);
+                padding-right: 0;
+                padding-left: 2rem;
+            }
+
+            .projects-wrapper {
+                height: auto !important;
+            }
+
+            .work {
+                position: relative;
+                height: auto;
+                padding: 15vh 0;
+                display: block;
+            }
+
+            .work .container {
+                position: relative;
+                top: 0;
+            }
+
+            .horizontal-scroll-wrapper {
+                overflow-x: auto;
+                scroll-snap-type: x mandatory;
+                margin-top: 0;
+            }
+
+            .horizontal-scroll-wrapper::-webkit-scrollbar {
+                display: none;
+            }
+
+            .work-strip {
+                padding: 0 5vw 10vh;
+                transition: none;
+            }
+
+            .project-card {
+                scroll-snap-align: start;
+            }
+
+            .project-card:nth-child(n) {
+                margin-top: 0;
+            }
+
+            .services-list li:hover {
+                padding-left: 0;
+            }
+
+            .services-list li:hover::before {
+                width: 0;
+            }
+
+            .cs-v-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .burger-btn {
+            display: none;
+            background: none;
+            border: none;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+            z-index: 200;
+            padding: 4px;
+        }
+
+        .burger-btn span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background-color: var(--c-text-primary);
+            transition: all 0.3s ease;
+        }
+
+        .burger-btn.active span:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+
+        .burger-btn.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .burger-btn.active span:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 1rem 5vw;
+            }
+
+            .burger-btn {
+                display: flex;
+            }
+
+            header nav {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 70vw;
+                height: 100vh;
+                background-color: var(--c-surface);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 2rem;
+                transition: right 0.4s cubic-bezier(0.77, 0, 0.175, 1);
+                z-index: 150;
+                border-left: 1px solid var(--c-border);
+            }
+
+            header nav.active {
+                right: 0;
+            }
+
+            .nav-divider {
+                width: 40px;
+                height: 1px;
+            }
+
+            .nav-link,
+            .manifeste-trigger,
+            .lang-toggle {
+                font-size: 1.25rem;
+            }
+
+            .contact-buttons-wrapper {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .contact-socials {
+                gap: 1.5rem;
+            }
+
+            .cursor-dot {
+                display: none;
+            }
+
+            * {
+                cursor: auto !important;
+            }
+
+            .project-info {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .cs-meta {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="preloader" id="preloader">
+        <div class="preloader-counter">
+            <span id="counter">0</span>
+            <span class="counter-symbol">%</span>
+        </div>
+        <div class="preloader-name">Medz</div>
+        <div class="preloader-bar">
+            <div class="preloader-bar-fill" id="bar-fill"></div>
+        </div>
+    </div>
+
+    <div class="grain"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <header>
+        <a href="#" class="logo">Medz</a>
+        <nav id="main-nav">
+            <a href="#work" class="nav-link nav-item" data-fr="Réalisations" data-en="Work">Réalisations</a>
+            <a href="#contact" class="nav-link nav-item" data-fr="Contact" data-en="Contact">Contact</a>
+            <button class="manifeste-trigger nav-item" id="about-trigger" data-fr="Manifeste"
+                data-en="About">Manifeste</button>
+            <div class="nav-divider"></div>
+            <button class="lang-toggle nav-item" data-lang="fr">FR</button>
+        </nav>
+        <button class="burger-btn" id="burger-btn" aria-label="Toggle Menu">
+            <span></span><span></span><span></span>
+        </button>
+        <button class="nav-close-btn" id="about-close" data-fr="✕ Fermer" data-en="✕ Close">✕ Fermer</button>
+    </header>
+
+    <button class="back-to-top" aria-label="Back to top">↑</button>
+
+    <!-- MANIFESTO OVERLAY -->
+    <div class="manifesto-overlay" id="manifesto-overlay">
+        <button class="manifesto-close" id="manifesto-close">✕</button>
+
+        <div class="manifesto-indicator" id="manifesto-indicator">
+            <span>Scroll</span>
+            <div class="indicator-arrow"></div>
+        </div>
+
+        <div class="manifesto-scroll-container" id="manifesto-scroll">
+            <!-- Bloc intro -->
+            <div class="manifesto-block" data-manifesto-block>
+                <span class="manifesto-label">Manifeste</span>
+                <h2 class="manifesto-opening">
+                    "A brand is never just a logo.<br>
+                    It's a decision about <em>who you are</em>."
+                </h2>
+            </div>
+
+            <!-- Bloc 01 -->
+            <div class="manifesto-block" data-manifesto-block>
+                <span class="manifesto-label">01 — Vision</span>
+                <p class="manifesto-belief">
+                    Stratégie d'abord.<br>Esthétique toujours.
+                </p>
+                <p class="manifesto-body">
+                    La plupart voient le design comme de la décoration.
+                    Je le vois comme la chose la plus honnête
+                    qu'une entreprise puisse dire sur elle-même.
+                    Mon travail : m'assurer qu'elle dit la bonne chose —
+                    et qu'elle la dit avec éclat.
+                </p>
+            </div>
+
+            <!-- Bloc 02 -->
+            <div class="manifesto-block" data-manifesto-block>
+                <span class="manifesto-label">02 — Origine</span>
+                <p class="manifesto-belief">
+                    Je n'ai jamais attendu<br>la permission d'apprendre.
+                </p>
+                <p class="manifesto-body">
+                    Lomé, Togo. 2017. Pas d'école, pas de mentor, pas de feuille de route.
+                    Juste l'obsession, l'itération et internet.
+                    7 ans plus tard — Art Director. Toujours obsédé.
+                </p>
+                <!-- Timeline -->
+                <div class="manifesto-timeline">
+                    <div class="manifesto-timeline-item">
+                        <span class="tl-year">2017</span>
+                        <span class="tl-label">Premier logo</span>
+                    </div>
+                    <div class="manifesto-timeline-item">
+                        <span class="tl-year">2019</span>
+                        <span class="tl-label">Premier système de marque</span>
+                    </div>
+                    <div class="manifesto-timeline-item">
+                        <span class="tl-year">2021</span>
+                        <span class="tl-label">Première agence</span>
+                    </div>
+                    <div class="manifesto-timeline-item">
+                        <span class="tl-year">2023</span>
+                        <span class="tl-label">Associate Art Director, Maono</span>
+                    </div>
+                    <div class="manifesto-timeline-item">
+                        <span class="tl-year">2025 →</span>
+                        <span class="tl-label">En construction</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bloc 03 -->
+            <div class="manifesto-block" data-manifesto-block>
+                <span class="manifesto-label">03 — Ancrage</span>
+                <p class="manifesto-belief">
+                    Je design depuis Lomé.<br>Pour le monde.
+                </p>
+                <p class="manifesto-body">
+                    Il y a une acuité particulière qui vient du fait de construire
+                    dans un contexte où rien n'est acquis.
+                    L'Afrique a façonné ma façon de penser les marques —
+                    le poids de l'identité, la puissance de la spécificité culturelle,
+                    la nécessité de designer des choses qui ont
+                    vraiment du sens pour de vraies personnes.
+                </p>
+            </div>
+
+            <!-- Bloc 04 -->
+            <div class="manifesto-block" data-manifesto-block>
+                <span class="manifesto-label">04 — Craft</span>
+                <p class="manifesto-belief">
+                    J'utilise les outils.<br>Les outils ne m'utilisent pas.
+                </p>
+                <p class="manifesto-body">
+                    Figma — Adobe Suite — Notion — L'IA comme partenaire de réflexion,
+                    pas comme raccourci.
+                </p>
+            </div>
+
+            <!-- Bloc 05 -->
+            <div class="manifesto-block" data-manifesto-block>
+                <span class="manifesto-label">05 — Direction</span>
+                <p class="manifesto-belief">
+                    La Direction Artistique n'est pas un titre mais une façon de voir.
+                </p>
+                <p class="manifesto-body">
+                    Ça veut dire demander pourquoi avant de demander comment.
+                    Ça veut dire que le concept n'est jamais séparé de l'exécution.
+                    Ça veut dire que chaque décision —
+                    typographie, couleur, mise en page, silence —
+                    est intentionnelle.
+                </p>
+            </div>
+
+            <!-- Closing -->
+            <div class="manifesto-block manifesto-closing" data-manifesto-block>
+                <p class="manifesto-closing-line">
+                    Si tu construis quelque chose qui
+                    <em>compte</em> — parlons.
+                </p>
+                <a href="mailto:dzessouamede@gmail.com" class="manifesto-contact-link">
+                    dzessouamede@gmail.com
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- SHARE MODAL -->
+    <div id="share-modal" class="share-modal">
+        <div class="share-modal-content">
+            <button class="share-close-btn" id="share-close" data-hover data-fr="✕" data-en="✕">✕</button>
+            <h3 class="share-title" data-fr="Partager le projet" data-en="Share project">Partager le projet</h3>
+            <div class="share-links">
+                <button class="share-link" data-hover data-network="x">x</button>
+                <button class="share-link" data-hover data-network="linkedin">LinkedIn</button>
+                <button class="share-link" data-hover data-network="facebook">Facebook</button>
+            </div>
+            <button class="copy-link-btn" id="copy-link-btn" data-hover data-fr="Copier le lien"
+                data-en="Copy link">Copier le lien</button>
+        </div>
+    </div>
+
+    <!-- MAIN PORTFOLIO -->
+    <main id="main-portfolio">
+        <section id="hero" class="hero">
+            <div class="hero-sticky">
+                <!-- Background 3D Sequence Canvas -->
+                <div class="hero-bg">
+                    <canvas id="hero-canvas"></canvas>
+                    <div class="hero-overlay"></div>
+                </div>
+
+                <!-- Marquee name loop -->
+                <div class="hero-marquee-wrapper">
+                    <div class="hero-marquee">
+                        <span>Amedée Dzessou</span>
+                        <span aria-hidden="true">Amedée Dzessou</span>
+                        <span aria-hidden="true">Amedée Dzessou</span>
+                        <span aria-hidden="true">Amedée Dzessou</span>
+                        <span aria-hidden="true">Amedée Dzessou</span>
+                    </div>
+                </div>
+
+                <!-- Subtitle block — centered or bottom-left -->
+                <div class="hero-meta fade-up">
+                    <p class="hero-title" data-fr="Directeur Artistique — Identité de Marque"
+                        data-en="Art Director — Brand Identity">Directeur Artistique — Identité de Marque</p>
+                    <p class="hero-location" data-fr="Lomé, Togo" data-en="Lomé, Togo">Lomé, Togo</p>
+                    <a href="#work" class="hero-cta" data-hover data-fr="Voir mes réalisations" data-en="View my work">Voir
+                        mes réalisations</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-wrapper">
+            <div class="about-sticky">
+                <div class="container">
+                    <div class="about-grid">
+                        <div class="about-text-block">
+                            <p class="about-phrase active">Je ne dessine pas des logos.<br> Je construis des identités.</p>
+                            <p class="about-phrase">Autodidacte depuis 2017.<br> J'ai appris plein de choses.</p>
+                            <p class="about-phrase">Lomé m'a formé.<br> Le monde est ma cible.</p>
+                            <p class="about-phrase">Je dirige artistiquement.<br> Ça veut dire : je pense avant de
+                                créer.
+                            </p>
+                            <p class="about-phrase">Votre Meilleur Designer au Monde. Disponible pour les projets qui
+                                ont quelque chose à dire.</p>
+                            <div class="about-cta">
+                                <button class="about-manifesto-btn" data-fr="Lire le manifeste"
+                                    data-en="Read manifesto">Lire le manifeste</button>
+                            </div>
+                        </div>
+
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-num" data-target="7">0</span>
+                                <span class="stat-label" data-fr="Années d'expérience<br>(Autodidacte depuis 2017)"
+                                    data-en="Years of experience<br>(Autodidact since 2017)">Années
+                                    d'expérience<br>(Autodidacte depuis 2017)</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-num" data-target="3">0</span>
+                                <span class="stat-label" data-fr="Pays d'intervention<br>(Togo + France + Senegal)"
+                                    data-en="Countries worked in<br>(Togo + France + Senegal)">Pays
+                                    d'intervention<br>(Togo + France + Senegal)</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-num" data-target="10" data-suffix="+">0</span>
+                                <span class="stat-label" data-fr="Marques façonnées<br>& élevées"
+                                    data-en="Brands shaped<br>& elevated">Marques façonnées<br>& élevées</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="projects-wrapper">
+            <div class="work">
+                <div class="container" style="position: relative;">
+                    <h2 class="section-title reveal" data-fr="Projets Sélectionnés" data-en="Selected Work">Projets
+                        Sélectionnés</h2>
+                </div>
+                <div class="horizontal-scroll-wrapper">
+                    <div class="work-strip">
+                        <a href="#" class="project-card reveal" data-hover data-project="0">
+                            <span class="project-number">01</span>
+                            <div class="project-card-content">
+                                <div class="project-visual">
+                                    <picture>
+                                        <source srcset="/images/projects/kumi/mockup-2.webp" type="image/webp">
+                                        <img src="/images/projects/kumi/mockup-2.webp" alt="Kùmi — Brand Identity"
+                                            loading="lazy">
+                                    </picture>
+                                </div>
+                                <div class="project-info">
+                                    <div>
+                                        <h3 class="project-name">Kùmi</h3>
+                                        <p class="project-meta" data-fr="Identité de Marque • 2023"
+                                            data-en="Brand Identity • 2023">Identité de Marque • 2023</p>
+                                    </div>
+                                    <button class="share-btn" aria-label="Share project">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <circle cx="18" cy="5" r="3"></circle>
+                                            <circle cx="6" cy="12" r="3"></circle>
+                                            <circle cx="18" cy="19" r="3"></circle>
+                                            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                                            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#" class="project-card reveal" data-hover data-project="1">
+                            <span class="project-number">02</span>
+                            <div class="project-card-content">
+                                <div class="project-visual">
+                                    <div class="visual-placeholder">S</div>
+                                </div>
+                                <div class="project-info">
+                                    <div>
+                                        <h3 class="project-name">Scobox</h3>
+                                        <p class="project-meta" data-fr="Système Visuel • 2022"
+                                            data-en="Visual System • 2022">Système Visuel • 2022</p>
+                                    </div>
+                                    <button class="share-btn" aria-label="Share project">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <circle cx="18" cy="5" r="3"></circle>
+                                            <circle cx="6" cy="12" r="3"></circle>
+                                            <circle cx="18" cy="19" r="3"></circle>
+                                            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                                            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#" class="project-card reveal" data-hover data-project="2">
+                            <span class="project-number">03</span>
+                            <div class="project-card-content">
+                                <div class="project-visual">
+                                    <div class="visual-placeholder">F</div>
+                                </div>
+                                <div class="project-info">
+                                    <div>
+                                        <h3 class="project-name">FlitCo Ventures</h3>
+                                        <p class="project-meta" data-fr="Identité de Marque • 2023"
+                                            data-en="Brand Identity • 2023">Identité de Marque • 2023</p>
+                                    </div>
+                                    <button class="share-btn" aria-label="Share project">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <circle cx="18" cy="5" r="3"></circle>
+                                            <circle cx="6" cy="12" r="3"></circle>
+                                            <circle cx="18" cy="19" r="3"></circle>
+                                            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                                            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#" class="project-card reveal" data-hover data-project="3">
+                            <span class="project-number">04</span>
+                            <div class="project-card-content">
+                                <div class="project-visual">
+                                    <div class="visual-placeholder">P</div>
+                                </div>
+                                <div class="project-info">
+                                    <div>
+                                        <h3 class="project-name">Proxy Emobility</h3>
+                                        <p class="project-meta" data-fr="Direction Artistique • 2024"
+                                            data-en="Art Direction • 2024">Direction Artistique • 2024</p>
+                                    </div>
+                                    <button class="share-btn" aria-label="Share project">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <circle cx="18" cy="5" r="3"></circle>
+                                            <circle cx="6" cy="12" r="3"></circle>
+                                            <circle cx="18" cy="19" r="3"></circle>
+                                            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                                            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#" class="project-card reveal" data-hover data-project="4">
+                            <span class="project-number">05</span>
+                            <div class="project-card-content">
+                                <div class="project-visual">
+                                    <div class="visual-placeholder">C</div>
+                                </div>
+                                <div class="project-info">
+                                    <div>
+                                        <h3 class="project-name">Camp IYF</h3>
+                                        <p class="project-meta" data-fr="Kit Visuel • 2021" data-en="Visual Kit • 2021">
+                                            Kit Visuel • 2021</p>
+                                    </div>
+                                    <button class="share-btn" aria-label="Share project">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <circle cx="18" cy="5" r="3"></circle>
+                                            <circle cx="6" cy="12" r="3"></circle>
+                                            <circle cx="18" cy="19" r="3"></circle>
+                                            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                                            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#" class="project-card reveal" data-hover data-project="5">
+                            <span class="project-number">06</span>
+                            <div class="project-card-content">
+                                <div class="project-visual">
+                                    <div class="visual-placeholder">L</div>
+                                </div>
+                                <div class="project-info">
+                                    <div>
+                                        <h3 class="project-name">LG</h3>
+                                        <p class="project-meta" data-fr="Direction Artistique Campagne • 2022"
+                                            data-en="Campaign Art Direction • 2022">Direction Artistique Campagne • 2022
+                                        </p>
+                                    </div>
+                                    <button class="share-btn" aria-label="Share project">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <circle cx="18" cy="5" r="3"></circle>
+                                            <circle cx="6" cy="12" r="3"></circle>
+                                            <circle cx="18" cy="19" r="3"></circle>
+                                            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                                            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="expertise" class="expertise">
+            <div class="container">
+                <h2 class="section-title reveal" data-fr="Expertise" data-en="Expertise">Expertise</h2>
+                <ul class="services-list">
+                    <li class="reveal" data-hover data-fr="Identité de Marque" data-en="Brand Identity">Identité de
+                        Marque</li>
+                    <li class="reveal" data-hover data-fr="Systèmes Visuels" data-en="Visual Systems">Systèmes Visuels
+                    </li>
+                    <li class="reveal" data-hover data-fr="Direction Artistique" data-en="Art Direction">Direction
+                        Artistique</li>
+                    <li class="reveal" data-hover data-fr="Kits Visuels Réseaux Sociaux"
+                        data-en="Social Media Visual Kits">Kits Visuels Réseaux Sociaux</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="testimonials-section" id="testimonials">
+            <div class="container">
+                <h2 class="section-title reveal" data-fr="Témoignages" data-en="Testimonials">Témoignages</h2>
+            </div>
+
+            <div class="testimonials-field" id="testimonials-field">
+                <div class="testimonials-center-text">
+                    <h3 class="reveal" data-delay="0.2" data-fr="Des mots qui<br><span class='accent'>comptent</span>"
+                        data-en="Words that<br><span class='accent'>matter</span>">Des mots qui<br><span
+                            class="accent">comptent</span></h3>
+                </div>
+                <!-- Cards générées en JS -->
+            </div>
+
+            <!-- Overlay pour carte sélectionnée -->
+            <div class="testimonial-overlay" id="testimonial-overlay">
+                <div class="testimonial-overlay-card">
+                    <button class="overlay-close">✕</button>
+                    <blockquote class="overlay-quote"></blockquote>
+                    <div class="overlay-author">
+                        <span class="overlay-name"></span>
+                        <span class="overlay-role"></span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2 class="section-title reveal" data-fr="Contact" data-en="Contact">Contact</h2>
+                <h3 class="contact-cta-big reveal" data-fr="Construisons quelque chose."
+                    data-en="Let's build something.">
+                    Construisons <br>quelque chose.</h3>
+
+                <div class="contact-buttons-wrapper reveal">
+                    <a href="mailto:dzessouamede@gmail.com" class="contact-action-btn" data-hover data-fr="Écrivez-moi"
+                        data-en="Get in touch">Écrivez-moi</a>
+                    <a href="https://wa.me/+22892609904" target="_blank" rel="noopener"
+                        class="contact-action-btn whatsapp-btn" data-hover>WhatsApp</a>
+                </div>
+
+                <div class="contact-socials reveal">
+                    <a href="https://www.behance.net/iamdka1" target="_blank" rel="noopener">Behance</a>
+                    <a href="https://www.linkedin.com/in/iamdka1/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://www.instagram.com/iam_dka1/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.tiktok.com/@iam_dka1" target="_blank" rel="noopener">TikTok</a>
+                    <a href="https://www.facebook.com/iamdka1" target="_blank" rel="noopener">Facebook</a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer-top">
+                <div class="footer-left">
+                    <span class="footer-logo">Medz</span>
+                    <span class="footer-tagline" data-fr="Directeur Artistique — Identité de Marque"
+                        data-en="Art Director — Brand Identity">Art Director — Brand Identity</span>
+                </div>
+                <div class="footer-right">
+                    <a href="mailto:dzessouamede@gmail.com" class="contact-email">
+                        <span class="text-bottom">dzessouamede@gmail.com</span>
+                    </a>
+                    <div class="footer-socials">
+                        <a href="https://www.behance.net/iamdka1" target="_blank" rel="noopener">Behance</a>
+                        <a href="https://www.linkedin.com/in/iamdka1/" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="https://www.instagram.com/iam_dka1/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.tiktok.com/@iam_dka1" target="_blank" rel="noopener">TikTok</a>
+                        <a href="https://www.facebook.com/iamdka1" target="_blank" rel="noopener">Facebook</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <span>© 2026 Amedée Dzessou</span>
+                <span class="footer-location" data-fr="Lomé, Togo" data-en="Lomé, Togo">Lomé, Togo</span>
+                <span class="footer-credit" data-fr="Conçu & développé par Medz"
+                    data-en="Designed & built by Medz">Designed & built by Medz</span>
+            </div>
+        </footer>
+    </main>
+
+    <!-- CASE STUDY MODAL -->
+    <div id="case-study" class="case-study-modal">
+        <nav class="cs-nav">
+            <button class="cs-back" data-hover data-fr="← Retour aux projets" data-en="← Back to work">← Retour aux
+                projets</button>
+            <div class="cs-counter">01 / 06</div>
+        </nav>
+
+        <div id="cs-content">
+            <!-- Content injected via JS -->
+        </div>
+    </div>
+
+    <script>
+        const projects = [
+            {
+                id: "kumi",
+                title: "Kùmi",
+                client: "Kùmi",
+                industry: { fr: "Culture & Création", en: "Culture & Creative" },
+                year: "2023",
+                tagline: { fr: "Identité ancrée dans la culture locale pour un rayonnement régional.", en: "Identity rooted in local culture for regional reach." },
+                role: { fr: "Art Direction — Visual Identity — Brand System", en: "Art Direction — Visual Identity — Brand System" },
+                brief: { fr: "Kùmi avait besoin d'une identité ancrée dans la culture locale, mais conçue pour rayonner à l'échelle régionale et au sein de la diaspora. Le défi était d'éviter les clichés tout en restant authentique.", en: "Kùmi needed an identity rooted in local culture, but designed to shine regionally and within the diaspora. The challenge was to avoid clichés while remaining authentic." },
+                approach: { fr: "Nous avons opté pour une direction typographique forte, inspirée des lettrages peints à la main, associée à une palette de couleurs terreuses et vibrantes.", en: "We opted for a strong typographic direction, inspired by hand-painted lettering, paired with an earthy and vibrant color palette." },
+                result: { fr: "Une marque qui résonne culturellement, adoptée rapidement par sa cible et qui se démarque dans un paysage créatif saturé.", en: "A brand that resonates culturally, quickly adopted by its target audience, standing out in a saturated creative landscape." },
+                behanceUrl: "https://www.behance.net/gallery/242854621/Kumi-Charte-Graphique?platform=direct",
+                sections: [
+                    {
+                        type: 'visuals-grid',
+                        label: 'Système logo',
+                        images: [
+                            { src: '/images/projects/kumi/systeme-logo-1.webp', alt: 'Kùmi — Système logo principal' },
+                            { src: '/images/projects/kumi/systeme-logo-2.webp', alt: 'Kùmi — Variantes logo' },
+                            { src: '/images/projects/kumi/systeme-logo-3.webp', alt: 'Kùmi — Logo monochrome' },
+                            { src: '/images/projects/kumi/systeme-logo-4.webp', alt: 'Kùmi — Règles de construction' }
+                        ]
+                    },
+                    {
+                        type: 'visual-full',
+                        label: 'Couleurs & Typographie',
+                        images: [
+                            { src: '/images/projects/kumi/couleur-typo.webp', alt: 'Kùmi — Palette de couleurs et typographie' }
+                        ]
+                    },
+                    {
+                        type: 'visual-full',
+                        label: 'Motif',
+                        images: [
+                            { src: '/images/projects/kumi/motif.webp', alt: 'Kùmi — Motif graphique' }
+                        ]
+                    },
+                    {
+                        type: 'visuals-grid',
+                        label: 'Applications',
+                        images: [
+                            { src: '/images/projects/kumi/mockup-1.webp', alt: 'Kùmi — Application mockup 1' },
+                            { src: '/images/projects/kumi/mockup-2.webp', alt: 'Kùmi — Application mockup 2' },
+                            { src: '/images/projects/kumi/mockup-3.webp', alt: 'Kùmi — Application mockup 3' },
+                            { src: '/images/projects/kumi/mockup-4.webp', alt: 'Kùmi — Application mockup 4' }
+                        ]
+                    }
+                ]
+            },
+            {
+                id: "scobox",
+                title: "Scobox",
+                client: "Scobox",
+                industry: { fr: "Tech & Logistique", en: "Tech & Logistics" },
+                year: "2022",
+                tagline: { fr: "Système visuel propre et évolutif pour une startup en croissance.", en: "Clean, scalable visual system for a growing startup." },
+                role: { fr: "Identité de Marque — Système Visuel", en: "Brand Identity — Visual System" },
+                brief: { fr: "Une startup logistique en pleine croissance nécessitait un système visuel propre et évolutif, capable de s'adapter à de multiples points de contact, du digital aux emballages physiques.", en: "A fast-growing logistics startup needed a clean and scalable visual system capable of adapting to multiple touchpoints, from digital to physical packaging." },
+                approach: { fr: "Création d'un système modulaire basé sur des grilles strictes et une typographie utilitaire, reflétant l'efficacité et la précision de leurs services.", en: "Creation of a modular system based on strict grids and utilitarian typography, reflecting the efficiency and the precision of their services." },
+                result: { fr: "Un déploiement fluide sur tous les supports, renforçant la crédibilité de Scobox auprès de ses partenaires B2B.", en: "A smooth deployment across all media, reinforcing Scobox's credibility with its B2B partners." },
+                behanceUrl: "https://www.behance.net/medz-design"
+            },
+            {
+                id: "flitco",
+                title: "FlitCo Ventures",
+                client: "FlitCo",
+                industry: { fr: "Investissement", en: "Investment" },
+                year: "2023",
+                tagline: { fr: "Autorité et confiance sans la rigidité de la finance traditionnelle.", en: "Authority and trust without the stiffness of traditional finance." },
+                role: { fr: "Identité de Marque", en: "Brand Identity" },
+                brief: { fr: "FlitCo souhaitait projeter autorité et confiance pour attirer des investisseurs, sans pour autant adopter la rigidité des marques financières traditionnelles.", en: "FlitCo wanted to project authority and trust to attract investors, without adopting the stiffness of traditional financial brands." },
+                approach: { fr: "Un équilibre subtil entre un design institutionnel (typographie à empattements moderne) et des accents de couleurs audacieux pour signaler leur approche innovante.", en: "A subtle balance between institutional design (modern serif typography) and bold color accents to signal their innovative approach." },
+                result: { fr: "Une identité statutaire qui a aidé FlitCo à sécuriser son premier grand tour de table avec assurance.", en: "A statutory identity that helped FlitCo secure its first major funding round with confidence." },
+                behanceUrl: "https://www.behance.net/medz-design"
+            },
+            {
+                id: "proxy",
+                title: "Proxy Emobility",
+                client: "Proxy",
+                industry: { fr: "Mobilité Verte", en: "Green Tech" },
+                year: "2024",
+                tagline: { fr: "Positionnement accessible et moderne sur le marché panafricain.", en: "Accessible and modern positioning in the Pan-African market." },
+                role: { fr: "Identité de Marque — Applications", en: "Brand Identity — Applications" },
+                brief: { fr: "Proxy s'introduisait sur un marché où la mobilité électrique était encore peu familière. La marque devait paraître accessible et moderne tout en conservant une forte crédibilité technologique.", en: "Proxy was entering a market where electric mobility was still unfamiliar. The brand needed to appear accessible and modern while maintaining strong technological credibility." },
+                approach: { fr: "Un positionnement tourné vers l'avenir, avec une esthétique épurée, des formes fluides évoquant le mouvement, et un ton de voix éducatif et rassurant.", en: "A forward-looking positioning, with a clean aesthetic, fluid shapes evoking movement, and an educational and reassuring tone of voice." },
+                result: { fr: "Une adoption facilitée par les utilisateurs locaux et une perception de marque leader sur le segment de la mobilité verte panafricaine.", en: "Facilitated adoption by local users and a perception as a leading brand in the Pan-African green mobility segment." },
+                behanceUrl: "https://www.behance.net/medz-design"
+            },
+            {
+                id: "camp",
+                title: "Camp IYF",
+                client: "IYF",
+                industry: { fr: "ONG & Jeunesse", en: "NGO & Youth" },
+                year: "2021",
+                tagline: { fr: "Énergie et communauté, structurées pour un usage institutionnel.", en: "Energy and community, structured for institutional use." },
+                role: { fr: "Identité Visuelle — Branding Événementiel", en: "Visual Identity — Event Branding" },
+                brief: { fr: "Créer l'identité visuelle d'un événement jeunesse. Il fallait capturer l'énergie et l'esprit de communauté, tout en restant suffisamment structuré pour une utilisation institutionnelle.", en: "Create the visual identity for a youth event. It had to capture energy and community spirit, while remaining structured enough for institutional use." },
+                approach: { fr: "Un système visuel dynamique utilisant des formes géométriques éclatées et une palette de couleurs vives, encadré par des règles de mise en page rigoureuses.", en: "A dynamic visual system using shattered geometric shapes and a bright color palette, framed by rigorous layout rules." },
+                result: { fr: "Un kit visuel percutant qui a généré un fort engagement sur les réseaux sociaux et unifié l'expérience sur place.", en: "A striking visual kit that generated strong engagement on social media and unified the on-site experience." },
+                behanceUrl: "https://www.behance.net/medz-design"
+            },
+            {
+                id: "lg",
+                title: "LG",
+                client: "LG",
+                industry: { fr: "Électronique Grand Public", en: "Consumer Electronics" },
+                year: "2022",
+                tagline: { fr: "Adaptation d'un langage de marque global à un contexte local.", en: "Adapting a global brand language to a local context." },
+                role: { fr: "Direction Artistique — Campagne", en: "Art Direction — Campaign" },
+                brief: { fr: "Adapter le langage de marque global de LG pour le marché local tout en conservant l'intégrité de l'identité de la marque.", en: "Adapt LG's global brand language for the local market while maintaining the integrity of the brand's identity." },
+                approach: { fr: "Création de visuels de campagne percutants qui résonnent avec les consommateurs locaux à travers des thèmes culturels et des mises en page modernes.", en: "Creation of impactful campaign visuals that resonate with local consumers through cultural themes and modern layouts." },
+                result: { fr: "Une augmentation significative de la visibilité de la marque et de l'engagement des consommateurs sur le marché cible.", en: "A significant increase in brand visibility and consumer engagement in the target market." },
+                behanceUrl: "https://www.behance.net/medz-design"
+            }
+        ];
+
+        let currentLang = 'fr';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Preloader Logic
+            const preloaderCounter = document.getElementById('counter');
+            const barFill = document.getElementById('bar-fill');
+            const preloader = document.getElementById('preloader');
+
+            if (preloader) {
+                let progress = 0;
+                const duration = 2000; // 2s total
+                const interval = 20; // tick every 20ms
+                const steps = duration / interval;
+
+                const easeOut = (t) => 1 - Math.pow(1 - t, 3);
+
+                let step = 0;
+                const timer = setInterval(() => {
+                    step++;
+                    const t = step / steps;
+                    progress = Math.round(easeOut(t) * 100);
+                    if (preloaderCounter) preloaderCounter.textContent = progress;
+                    if (barFill) barFill.style.width = progress + '%';
+
+                    if (progress >= 100) {
+                        clearInterval(timer);
+                        setTimeout(() => {
+                            preloader.classList.add('hidden');
+                            document.body.classList.add('loaded');
+                        }, 400);
+                    }
+                }, interval);
+            }
+
+            // Global Reveals
+            const reveals = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.15 });
+
+            reveals.forEach(el => revealObserver.observe(el));
+
+            // Case Study Switcher
+            window.switchCaseStudy = function (outEl, inEl) {
+                outEl.style.transition = 'opacity 0.4s ease, transform 0.4s ease';
+                outEl.style.opacity = '0';
+                outEl.style.transform = 'translateX(-40px)';
+
+                setTimeout(() => {
+                    outEl.classList.remove('open');
+                    outEl.classList.remove('active'); // Compatibility with existing modal logic
+                    inEl.style.transform = 'translateX(40px)';
+                    inEl.style.opacity = '0';
+                    inEl.classList.add('open');
+                    inEl.classList.add('active'); // Compatibility with existing modal logic
+                    requestAnimationFrame(() => {
+                        inEl.style.transition = 'opacity 0.4s ease, transform 0.4s ease';
+                        inEl.style.opacity = '1';
+                        inEl.style.transform = 'translateX(0)';
+                    });
+                }, 400);
+            };
+
+            // Custom Cursor Logic
+            const dot = document.getElementById('cursor-dot');
+            const follower = document.getElementById('cursor-follower');
+
+            if (dot && follower && window.matchMedia("(pointer: fine)").matches) {
+                let mouseX = 0, mouseY = 0;
+                let followerX = 0, followerY = 0;
+
+                document.addEventListener('mousemove', (e) => {
+                    mouseX = e.clientX;
+                    mouseY = e.clientY;
+                    dot.style.left = mouseX + 'px';
+                    dot.style.top = mouseY + 'px';
+                });
+
+                function animateFollower() {
+                    followerX += (mouseX - followerX) * 0.12;
+                    followerY += (mouseY - followerY) * 0.12;
+                    follower.style.left = followerX + 'px';
+                    follower.style.top = followerY + 'px';
+                    requestAnimationFrame(animateFollower);
+                }
+                animateFollower();
+
+                const updateHoverElements = () => {
+                    const clickables = document.querySelectorAll('a, button, .project-card, [data-hover]');
+                    const projectCards = document.querySelectorAll('.project-card');
+
+                    clickables.forEach(el => {
+                        el.addEventListener('mouseenter', () => {
+                            dot.classList.add('hover');
+                            follower.classList.add('hover');
+                        });
+                        el.addEventListener('mouseleave', () => {
+                            dot.classList.remove('hover');
+                            follower.classList.remove('hover');
+                        });
+                    });
+
+                    projectCards.forEach(el => {
+                        el.addEventListener('mouseenter', () => {
+                            follower.classList.add('hover-project');
+                        });
+                        el.addEventListener('mouseleave', () => {
+                            follower.classList.remove('hover-project');
+                        });
+                    });
+                };
+                updateHoverElements();
+
+                // Re-export this for cases where we inject DOM elements
+                window.updateHoverElements = updateHoverElements;
+
+                document.addEventListener('mouseleave', () => {
+                    dot.style.opacity = '0';
+                    follower.style.opacity = '0';
+                });
+                document.addEventListener('mouseenter', () => {
+                    dot.style.opacity = '1';
+                    follower.style.opacity = '1';
+                });
+            }
+
+            // Language Switcher
+            const langToggle = document.querySelector('.lang-toggle');
+            const translatableElements = document.querySelectorAll('[data-fr]');
+
+            const setLanguage = (lang) => {
+                currentLang = lang;
+                if (langToggle) {
+                    langToggle.dataset.lang = lang;
+                    langToggle.textContent = lang.toUpperCase();
+                }
+
+                translatableElements.forEach(el => {
+                    if (el.dataset[lang]) {
+                        if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+                            el.placeholder = el.dataset[lang];
+                        } else {
+                            el.innerHTML = el.dataset[lang];
+                        }
+                    }
+                });
+                // Update modal if open
+                if (document.querySelector('.case-study-modal').classList.contains('active')) {
+                    const currentProjIdx = parseInt(document.querySelector('.cs-counter').dataset.idx);
+                    renderCaseStudy(currentProjIdx);
+                }
+            };
+
+            if (langToggle) {
+                langToggle.addEventListener('click', () => {
+                    const newLang = currentLang === 'fr' ? 'en' : 'fr';
+                    setLanguage(newLang);
+                });
+            }
+
+            // Intersection Observer
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.2 });
+
+            document.querySelectorAll('.fade-up, .fade-right').forEach((el, i) => {
+                if (el.closest('.hero-content')) el.style.transitionDelay = `${i * 0.15}s`;
+                observer.observe(el);
+            });
+
+            // Case Study Logic
+            const modal = document.getElementById('case-study');
+            const csContent = document.getElementById('cs-content');
+            const backBtn = document.querySelector('.cs-back');
+            const counter = document.querySelector('.cs-counter');
+
+            const renderCaseStudy = (index) => {
+                const p = projects[index];
+                const nextIdx = (index + 1) % projects.length;
+                const nextP = projects[nextIdx];
+
+                counter.textContent = `0${index + 1} / 0${projects.length}`;
+                counter.dataset.idx = index;
+
+                const l = currentLang;
+
+                let visualsHtml = '';
+                if (p.sections) {
+                    visualsHtml = p.sections.map(section => {
+                        if (section.type === 'visual-full') {
+                            return `
+                                <div class="cs-visual-block">
+                                    <div class="container">
+                                        <span class="cs-visual-label">${section.label}</span>
+                                        <picture>
+                                            <source srcset="${section.images[0].src}" type="image/webp">
+                                            <img src="${section.images[0].src}" alt="${section.images[0].alt}" loading="lazy" width="1600" height="900">
+                                        </picture>
+                                    </div>
+                                </div>
+                            `;
+                        } else if (section.type === 'visuals-grid') {
+                            return `
+                                <div class="cs-visual-block">
+                                    <div class="container">
+                                        <span class="cs-visual-label">${section.label}</span>
+                                    </div>
+                                    <div class="container cs-grid">
+                                        ${section.images.map(img => `
+                                            <picture>
+                                                <source srcset="${img.src}" type="image/webp">
+                                                <img src="${img.src}" alt="${img.alt}" loading="lazy">
+                                            </picture>
+                                        `).join('')}
+                                    </div>
+                                </div>
+                            `;
+                        }
+                        return '';
+                    }).join('');
+                } else {
+                    // Fallback visual structure for other projects
+                    visualsHtml = `
+                        <div class="cs-visual-block">
+                            <div class="container" style="height: 60vh; background: #141414; display: flex; align-items: center; justify-content: center; color: #333; font-family: var(--f-display); font-size: 5rem;">
+                                VISUALS COMING SOON
+                            </div>
+                        </div>
+                    `;
+                }
+
+                csContent.innerHTML = `
+                    <div class="cs-hero">
+                        <div class="container">
+                            <div class="cs-meta">
+                                <span>${p.client}</span>
+                                <span>${p.industry[l]}</span>
+                                <span>${p.year}</span>
+                            </div>
+                            <h1 class="cs-title">${p.title}</h1>
+                            <p class="cs-tagline">${p.tagline[l]}</p>
+                            <p class="cs-role">${p.role[l]}</p>
+                        </div>
+                    </div>
+
+                    <div class="container">
+                        <div class="cs-section">
+                            <h3 class="cs-label">${l === 'fr' ? 'LE BRIEF' : 'THE BRIEF'}</h3>
+                            <div class="cs-text"><p>${p.brief[l]}</p></div>
+                        </div>
+
+                        <div class="cs-section">
+                            <h3 class="cs-label">${l === 'fr' ? 'L\'APPROCHE' : 'THE APPROACH'}</h3>
+                            <div class="cs-text"><p>${p.approach[l]}</p></div>
+                        </div>
+                    </div>
+
+                    <div class="cs-visuals-container">
+                        ${visualsHtml}
+                    </div>
+
+                    <div class="container">
+                        <div class="cs-section">
+                            <h3 class="cs-label">${l === 'fr' ? 'LE RÉSULTAT' : 'THE RESULT'}</h3>
+                            <div class="cs-text">
+                                <p>${p.result[l]}</p>
+                                ${p.behanceUrl ? `
+                                    <div class="cs-behance-link">
+                                        <a href="${p.behanceUrl}"
+                                           target="_blank"
+                                           rel="noopener noreferrer"
+                                           class="cs-behance-btn">
+                                            <span>${l === 'fr' ? 'Voir le projet complet' : 'See full project'}</span>
+                                            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                                <path d="M1 13L13 1M13 1H5M13 1V9"
+                                                      stroke="currentColor"
+                                                      stroke-width="1.5"
+                                                      stroke-linecap="round"
+                                                      stroke-linejoin="round"/>
+                                            </svg>
+                                        </a>
+                                        <span class="cs-behance-label">${l === 'fr' ? 'sur Behance' : 'on Behance'}</span>
+                                    </div>
+                                ` : ''}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cs-next">
+                        <div class="container">
+                            <p class="cs-next-label">${l === 'fr' ? 'PROJET SUIVANT' : 'NEXT PROJECT'}</p>
+                            <a href="#" class="cs-next-link" data-hover data-next="${nextIdx}">
+                                <h2 class="cs-next-title">${nextP.title} →</h2>
+                            </a>
+                        </div>
+                    </div>
+                `;
+
+                updateHoverElements();
+
+                document.querySelector('.cs-next-link').addEventListener('click', (e) => {
+                    e.preventDefault();
+                    modal.scrollTo({ top: 0, behavior: 'smooth' });
+                    setTimeout(() => renderCaseStudy(nextIdx), 300);
+                });
+            };
+
+            document.querySelectorAll('.project-card').forEach(card => {
+                card.addEventListener('click', (e) => {
+                    if (e.target.closest('.share-btn')) return;
+                    e.preventDefault();
+                    const idx = parseInt(card.dataset.project);
+                    renderCaseStudy(idx);
+                    modal.classList.add('active');
+                    document.getElementById('main-portfolio').classList.add('fade-out');
+                    document.body.classList.add('modal-open');
+                });
+            });
+
+            backBtn.addEventListener('click', () => {
+                modal.classList.remove('active');
+                document.getElementById('main-portfolio').classList.remove('fade-out');
+                document.body.classList.remove('modal-open');
+            });
+
+            // Share Modal Logic
+            const shareModal = document.getElementById('share-modal');
+            const shareCloseBtn = document.getElementById('share-close');
+            const copyLinkBtn = document.getElementById('copy-link-btn');
+            let currentShareUrl = '';
+            let currentShareTitle = '';
+
+            document.querySelectorAll('.share-btn').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    const card = e.target.closest('.project-card');
+                    const idx = parseInt(card.dataset.project);
+                    const p = projects[idx];
+
+                    currentShareUrl = window.location.origin + window.location.pathname + '?project=' + idx;
+                    currentShareTitle = p.title;
+
+                    shareModal.classList.add('active');
+                });
+            });
+
+            shareCloseBtn.addEventListener('click', () => {
+                shareModal.classList.remove('active');
+                copyLinkBtn.textContent = currentLang === 'fr' ? 'Copier le lien' : 'Copy link';
+            });
+
+            shareModal.addEventListener('click', (e) => {
+                if (e.target === shareModal) {
+                    shareModal.classList.remove('active');
+                    copyLinkBtn.textContent = currentLang === 'fr' ? 'Copier le lien' : 'Copy link';
+                }
+            });
+
+            document.querySelectorAll('.share-link').forEach(link => {
+                link.addEventListener('click', (e) => {
+                    const network = link.dataset.network;
+                    let url = '';
+                    const encodedUrl = encodeURIComponent(currentShareUrl);
+                    const encodedTitle = encodeURIComponent(currentShareTitle);
+
+                    if (network === 'twitter') {
+                        url = `https://twitter.com/intent/tweet?url=${encodedUrl}&text=${encodedTitle}`;
+                    } else if (network === 'linkedin') {
+                        url = `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`;
+                    } else if (network === 'facebook') {
+                        url = `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`;
+                    }
+
+                    if (url) {
+                        window.open(url, '_blank', 'width=600,height=400');
+                    }
+                });
+            });
+
+            copyLinkBtn.addEventListener('click', () => {
+                navigator.clipboard.writeText(currentShareUrl).then(() => {
+                    copyLinkBtn.textContent = currentLang === 'fr' ? 'Lien copié !' : 'Link copied!';
+                    setTimeout(() => {
+                        copyLinkBtn.textContent = currentLang === 'fr' ? 'Copier le lien' : 'Copy link';
+                    }, 2000);
+                });
+            });
+
+            // Manifesto Overlay Logic
+            const aboutTrigger = document.getElementById('about-trigger');
+            const aboutClose = document.getElementById('about-close');
+            const manifestoOverlay = document.getElementById('manifesto-overlay');
+            const manifestoScroll = document.getElementById('manifesto-scroll');
+            const manifestoClose = document.getElementById('manifesto-close');
+            const mainPortfolio = document.getElementById('main-portfolio');
+            const headerElement = document.querySelector('header');
+
+            const manifestoIndicator = document.getElementById('manifesto-indicator');
+
+            const openManifesto = (e) => {
+                if (e) e.preventDefault();
+                manifestoOverlay.classList.add('open');
+                if (headerElement) headerElement.classList.add('overlay-active');
+                mainPortfolio.classList.add('fade-out');
+                document.body.style.overflow = 'hidden';
+                if (manifestoIndicator) manifestoIndicator.classList.remove('hidden');
+
+                // Reset scroll and update blocks
+                setTimeout(() => {
+                    if (manifestoScroll) {
+                        manifestoScroll.scrollTop = 0;
+                        updateManifestoBlocks();
+                    }
+                }, 50);
+            };
+
+            const closeManifesto = () => {
+                manifestoOverlay.classList.remove('open');
+                if (headerElement) headerElement.classList.remove('overlay-active');
+                mainPortfolio.classList.remove('fade-out');
+                document.body.style.overflow = '';
+            };
+
+            const aboutManifestoBtn = document.querySelector('.about-manifesto-btn');
+
+            aboutTrigger.addEventListener('click', openManifesto);
+            if (manifestoClose) manifestoClose.addEventListener('click', closeManifesto);
+            if (aboutManifestoBtn) aboutManifestoBtn.addEventListener('click', openManifesto);
+
+            // --- MANIFESTO BLUR LOGIC ---
+            const manifestoBlocks = document.querySelectorAll('[data-manifesto-block]');
+
+            function updateManifestoBlocks() {
+                if (!manifestoScroll) return;
+                const containerRect = manifestoScroll.getBoundingClientRect();
+                const viewportCenter = containerRect.height / 2;
+                const focusZone = containerRect.height * 0.35;
+
+                // Toggle indicator
+                if (manifestoIndicator) {
+                    if (manifestoScroll.scrollTop > 50) {
+                        manifestoIndicator.classList.add('hidden');
+                    } else {
+                        manifestoIndicator.classList.remove('hidden');
+                    }
+                }
+
+                manifestoBlocks.forEach(block => {
+                    const blockRect = block.getBoundingClientRect();
+                    // Distance Relative to the manifestoScroll container
+                    const blockCenter = blockRect.top - containerRect.top + blockRect.height / 2;
+                    const distance = Math.abs(blockCenter - viewportCenter);
+
+                    const clearThreshold = containerRect.height * 0.25;
+                    const maxThreshold = focusZone * 1.2;
+
+                    if (distance <= clearThreshold) {
+                        block.style.filter = 'blur(0px)';
+                        block.style.opacity = '1';
+                        block.style.transform = 'translateY(0px)';
+                    } else if (distance < maxThreshold) {
+                        const normalized = (distance - clearThreshold) / (maxThreshold - clearThreshold);
+                        const blur = normalized * 10;
+                        const opacity = 1 - normalized * 0.6;
+                        const translateY = normalized * 18;
+                        const direction = blockCenter > viewportCenter ? 1 : -1;
+
+                        block.style.filter = `blur(${blur}px)`;
+                        block.style.opacity = opacity;
+                        block.style.transform = `translateY(${direction * translateY}px)`;
+                    } else {
+                        const isBefore = blockCenter > viewportCenter;
+                        block.style.filter = 'blur(15px)';
+                        block.style.opacity = '0.05';
+                        block.style.transform = `translateY(${isBefore ? '30px' : '-30px'})`;
+                    }
+                    block.style.transition = 'filter 0.2s ease, opacity 0.2s ease, transform 0.2s ease';
+                });
+            }
+
+            if (manifestoScroll) {
+                manifestoScroll.addEventListener('scroll', updateManifestoBlocks, { passive: true });
+            }
+
+            // Scroll Hijack Logic
+            const projectsWrapper = document.querySelector('.projects-wrapper');
+            const projectsSection = document.querySelector('.work');
+            const projectsTrack = document.querySelector('.work-strip');
+
+            // About Scrolly Elements
+            const aboutWrapper = document.querySelector('.about-wrapper');
+            const aboutPhrases = document.querySelectorAll('.about-phrase');
+            // Hero 3D Sequence Setup
+            const heroSection = document.getElementById('hero');
+            const heroCanvas = document.getElementById('hero-canvas');
+            const heroCtx = heroCanvas ? heroCanvas.getContext('2d') : null;
+            const heroMeta = document.querySelector('.hero-meta');
+            const heroFrameCount = 40;
+            const heroFrames = [];
+            let heroFramesLoaded = 0;
+            let currentHeroFrameIndex = 0;
+
+            const getFramePath = (index) => {
+                const numStr = String(index).padStart(3, '0');
+                return `/sequence-3D/ezgif-frame-${numStr}.jpg`;
+            };
+
+            const renderHeroFrame = () => {
+                if (!heroCanvas || !heroCtx || heroFrames.length === 0) return;
+                const img = heroFrames[currentHeroFrameIndex];
+                if (!img || !img.complete || img.naturalWidth === 0) return;
+
+                const cWidth = heroCanvas.width;
+                const cHeight = heroCanvas.height;
+                const imgAspect = img.naturalWidth / img.naturalHeight;
+                const canvasAspect = cWidth / cHeight;
+                let dWidth, dHeight, dx, dy;
+
+                if (canvasAspect > imgAspect) {
+                    dWidth = cWidth;
+                    dHeight = cWidth / imgAspect;
+                    dx = 0;
+                    dy = (cHeight - dHeight) / 2;
+                } else {
+                    dWidth = cHeight * imgAspect;
+                    dHeight = cHeight;
+                    dx = (cWidth - dWidth) / 2;
+                    dy = 0;
+                }
+
+                heroCtx.clearRect(0, 0, cWidth, cHeight);
+                heroCtx.drawImage(img, dx, dy, dWidth, dHeight);
+            };
+
+            const resizeHeroCanvas = () => {
+                if (!heroCanvas) return;
+                const dpr = Math.min(window.devicePixelRatio || 1, 2);
+                const rect = heroCanvas.getBoundingClientRect();
+                heroCanvas.width = rect.width * dpr;
+                heroCanvas.height = rect.height * dpr;
+                renderHeroFrame();
+            };
+
+            for (let i = 1; i <= heroFrameCount; i++) {
+                const img = new Image();
+                img.src = getFramePath(i);
+                img.onload = () => {
+                    heroFramesLoaded++;
+                    if (i === 1 && currentHeroFrameIndex === 0) renderHeroFrame();
+                };
+                heroFrames.push(img);
+            }
+
+            window.addEventListener('resize', resizeHeroCanvas);
+            resizeHeroCanvas();
+
+            let trackWidth = 0;
+            let windowWidth = 0;
+            let maxScroll = 0;
+            let wrapperTop = 0;
+            let aboutTop = 0;
+            let isMobile = false;
+
+            const calculateDimensions = () => {
+                windowWidth = window.innerWidth;
+                isMobile = windowWidth <= 1024;
+
+                // Projects Dimensions
+                if (projectsWrapper && projectsTrack) {
+                    if (isMobile) {
+                        projectsWrapper.style.height = '';
+                        projectsTrack.style.transform = '';
+                    } else {
+                        const currentTransform = projectsTrack.style.transform;
+                        projectsTrack.style.transform = '';
+                        trackWidth = projectsTrack.scrollWidth;
+                        maxScroll = trackWidth - windowWidth;
+                        wrapperTop = projectsWrapper.getBoundingClientRect().top + window.scrollY;
+                        const buffer = window.innerHeight * 0.8; // Increased delay to ensure the section is clearly pinned before moving
+                        projectsWrapper.style.height = `calc(100vh + ${maxScroll}px + ${buffer * 2}px)`;
+                        projectsTrack.style.transform = currentTransform;
+                    }
+                }
+
+                // About Dimensions
+                if (aboutWrapper) {
+                    if (isMobile) {
+                        aboutWrapper.style.height = '';
+                    } else {
+                        aboutTop = aboutWrapper.getBoundingClientRect().top + window.scrollY;
+                        aboutWrapper.style.height = ''; // Let CSS min-height handle it
+                    }
+                }
+
+                resizeHeroCanvas();
+                updateScrollHijack();
+            };
+
+            const updateScrollHijack = () => {
+                const scrollY = window.scrollY;
+
+                // Hero 3D Sequence Scroll Progress
+                if (heroSection && heroCanvas) {
+                    const heroHeight = heroSection.offsetHeight;
+                    const maxHeroScroll = heroHeight - window.innerHeight;
+                    if (maxHeroScroll > 0) {
+                        const heroScroll = Math.max(0, Math.min(scrollY, maxHeroScroll));
+                        const progress = heroScroll / maxHeroScroll;
+                        const targetFrame = Math.min(heroFrameCount - 1, Math.floor(progress * heroFrameCount));
+                        if (targetFrame !== currentHeroFrameIndex) {
+                            currentHeroFrameIndex = targetFrame;
+                            renderHeroFrame();
+                        }
+                    }
+                }
+
+                // About Scrolly Update
+                if (aboutWrapper && !isMobile) {
+                    const rect = aboutWrapper.getBoundingClientRect();
+                    const sectionHeight = aboutWrapper.offsetHeight;
+                    const scrolled = -rect.top;
+                    const scrollableDist = sectionHeight - window.innerHeight;
+
+                    if (scrollableDist > 0) {
+                        const progress = Math.max(0, Math.min(1, scrolled / scrollableDist));
+                        const phraseIndex = Math.min(
+                            Math.floor(progress * aboutPhrases.length),
+                            aboutPhrases.length - 1
+                        );
+
+                        let currentPhrase = parseInt(aboutWrapper.dataset.currentPhrase ?? "-1");
+
+                        if (phraseIndex !== currentPhrase && phraseIndex >= 0) {
+                            aboutPhrases.forEach((p, idx) => {
+                                if (idx === phraseIndex) {
+                                    p.classList.remove('exit');
+                                    p.classList.add('active');
+                                } else if (idx < phraseIndex) {
+                                    p.classList.remove('active');
+                                    p.classList.add('exit');
+                                } else {
+                                    p.classList.remove('active', 'exit');
+                                }
+                            });
+
+                            currentPhrase = phraseIndex;
+                            aboutWrapper.dataset.currentPhrase = currentPhrase;
+                        }
+
+                        if (scrolled <= 0) {
+                            aboutPhrases.forEach((p, i) => {
+                                p.classList.remove('exit');
+                                if (i === 0) {
+                                    p.classList.add('active');
+                                } else {
+                                    p.classList.remove('active');
+                                }
+                            });
+                            aboutWrapper.dataset.currentPhrase = "0";
+                            currentPhrase = 0;
+                        }
+
+                        const aboutCta = document.querySelector('.about-cta');
+                        if (aboutCta) {
+                            if (currentPhrase === aboutPhrases.length - 1) {
+                                aboutCta.classList.add('visible');
+                            } else {
+                                aboutCta.classList.remove('visible');
+                            }
+                        }
+                    }
+                }
+
+                // Projects Scroll Update
+                if (projectsWrapper && projectsTrack && !isMobile) {
+                    const buffer = window.innerHeight * 0.8;
+                    const startScroll = wrapperTop + buffer;
+                    const endScroll = startScroll + maxScroll;
+
+                    if (scrollY < wrapperTop) {
+                        projectsTrack.style.transform = `translateX(0px)`;
+                    } else if (scrollY >= wrapperTop && scrollY < startScroll) {
+                        projectsTrack.style.transform = `translateX(0px)`;
+                    } else if (scrollY >= startScroll && scrollY <= endScroll) {
+                        const progress = scrollY - startScroll;
+                        projectsTrack.style.transform = `translateX(-${progress}px)`;
+                    } else if (scrollY > endScroll) {
+                        projectsTrack.style.transform = `translateX(-${maxScroll}px)`;
+                    }
+                }
+            };
+
+            window.addEventListener('scroll', updateScrollHijack, { passive: true });
+            window.addEventListener('resize', calculateDimensions);
+
+            // Initial call to set heights
+            setTimeout(calculateDimensions, 100);
+
+            // Navigation Active State
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('header nav .nav-link[href^="#"]');
+            const header = document.querySelector('header');
+            const backToTop = document.querySelector('.back-to-top');
+
+            window.addEventListener('scroll', () => {
+                // Header Background
+                if (window.scrollY > window.innerHeight * 0.1) {
+                    if (header) header.classList.add('scrolled');
+                } else {
+                    if (header) header.classList.remove('scrolled');
+                }
+
+                // Back to Top Button
+                if (window.scrollY > window.innerHeight * 0.9) {
+                    if (backToTop) {
+                        backToTop.classList.add('visible');
+
+                        // Prevent overlap with footer
+                        const footer = document.querySelector('.site-footer');
+                        if (footer) {
+                            const footerRect = footer.getBoundingClientRect();
+                            const windowHeight = window.innerHeight;
+                            const bottomSpacing = 32; // 2rem
+
+                            if (footerRect.top < windowHeight) {
+                                const overlap = windowHeight - footerRect.top;
+                                backToTop.style.bottom = (bottomSpacing + overlap) + 'px';
+                            } else {
+                                backToTop.style.bottom = bottomSpacing + 'px';
+                            }
+                        }
+                    }
+                } else {
+                    if (backToTop) backToTop.classList.remove('visible');
+                }
+
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    if (scrollY >= (sectionTop - window.innerHeight / 3)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+
+            if (backToTop) {
+                backToTop.addEventListener('click', () => {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+
+            const logo = document.querySelector('.logo');
+            if (logo) {
+                logo.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                    if (typeof closeManifesto === 'function') {
+                        closeManifesto();
+                    }
+                });
+            }
+
+            // Burger Menu Logic
+            const burgerBtn = document.getElementById('burger-btn');
+            const mainNav = document.getElementById('main-nav');
+            const navItems = document.querySelectorAll('.nav-item');
+
+            if (burgerBtn && mainNav) {
+                burgerBtn.addEventListener('click', () => {
+                    burgerBtn.classList.toggle('active');
+                    mainNav.classList.toggle('active');
+                    document.body.style.overflow = mainNav.classList.contains('active') ? 'hidden' : '';
+                });
+
+                navItems.forEach(item => {
+                    item.addEventListener('click', () => {
+                        burgerBtn.classList.remove('active');
+                        mainNav.classList.remove('active');
+                        document.body.style.overflow = '';
+                    });
+                });
+            }
+
+            // CTA Magnetic Effect
+            const cta = document.querySelector('.hero-cta');
+            if (cta) {
+                cta.addEventListener('mousemove', (e) => {
+                    const rect = cta.getBoundingClientRect();
+                    const centerX = rect.left + rect.width / 2;
+                    const centerY = rect.top + rect.height / 2;
+                    const deltaX = (e.clientX - centerX) * 0.25;
+                    const deltaY = (e.clientY - centerY) * 0.25;
+
+                    cta.style.transform = `translate(${deltaX}px, ${deltaY}px)`;
+                });
+
+                cta.addEventListener('mouseleave', () => {
+                    cta.style.transform = 'translate(0, 0)';
+                    cta.style.transition = 'transform 0.4s cubic-bezier(0.16, 1, 0.3, 1)';
+                });
+
+                cta.addEventListener('mouseenter', () => {
+                    cta.style.transition = 'transform 0.1s ease';
+                });
+            }
+
+            // Stat Counters Animation
+            function animateCounter(el) {
+                const target = parseInt(el.dataset.target);
+                const duration = 1200;
+                const step = 16;
+                const increment = target / (duration / step);
+                let current = 0;
+
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        current = target;
+                        clearInterval(timer);
+                    }
+                    el.textContent = Math.floor(current) + (el.dataset.suffix || '');
+                }, step);
+            }
+
+            const counters = document.querySelectorAll('[data-target]');
+            const counterObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        animateCounter(entry.target);
+                        counterObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            counters.forEach(el => counterObserver.observe(el));
+
+            // --- TESTIMONIALS LOGIC: ORBIT & DRAG ---
+            const testimonials = [
+                {
+                    quote: "Medz ne livre pas juste un logo. Il arrive avec une vision complète, une direction. C'est rare.",
+                    name: "Kofi Mensah",
+                    role: "CEO, Scobox",
+                    country: "🇹🇬"
+                },
+                {
+                    quote: "Ce qui m'a frappé c'est sa capacité à comprendre l'âme d'une marque avant même de commencer.",
+                    name: "Ama Diallo",
+                    role: "Fondatrice, Kùmi",
+                    country: "🇸🇳"
+                },
+                {
+                    quote: "Un Art Director qui pense stratégiquement. Le résultat final a dépassé tout ce qu'on imaginait.",
+                    name: "Jean-Pierre Adou",
+                    role: "Directeur Marketing, FlitCo Ventures",
+                    country: "🇹🇬"
+                },
+                {
+                    quote: "Medz a su traduire notre mission en langage visuel. L'identité qu'il a créée nous ressemble vraiment.",
+                    name: "Fatoumata Traoré",
+                    role: "Coordinatrice, Camp IYF",
+                    country: "🇨🇮"
+                },
+                {
+                    quote: "Travailler avec lui c'est travailler avec quelqu'un qui refuse le banal. Chaque décision est justifiée.",
+                    name: "Yasmine Nkosi",
+                    role: "Brand Manager, Proxy Emobility",
+                    country: "🇹🇬"
+                }
+            ];
+
+            const field = document.getElementById('testimonials-field');
+            const testimonialOverlay = document.getElementById('testimonial-overlay');
+
+            if (field && testimonialOverlay) {
+                const cardsData = [];
+                let isAnyDragging = false;
+                let mouseX = 0, mouseY = 0;
+
+                field.addEventListener('mousemove', (e) => {
+                    const rect = field.getBoundingClientRect();
+                    mouseX = e.clientX - rect.left;
+                    mouseY = e.clientY - rect.top;
+                });
+
+                testimonials.forEach((t, i) => {
+                    const card = document.createElement('div');
+                    card.className = 'testimonial-card reveal';
+                    card.innerHTML = `
+                        <div class="card-quote">"${t.quote}"</div>
+                        <div class="card-author">
+                            <span class="card-name">${t.name} ${t.country}</span>
+                            <span class="card-role">${t.role}</span>
+                        </div>
+                    `;
+
+                    const cData = {
+                        el: card,
+                        isDragging: false,
+                        x: 0, y: 0, // current pos absolute to field center
+                        tx: 0, ty: 0, // target pos
+                        vx: 0, vy: 0, // velocity
+                        angle: (i / testimonials.length) * Math.PI * 2, // initial orbit angle
+                        orbitRadius: 280 + (Math.random() * 80),
+                        orbitSpeed: 0.0003 + (Math.random() * 0.0002),
+                        dragOffsetX: 0,
+                        dragOffsetY: 0,
+                        baseRotate: -5 + Math.random() * 10
+                    };
+                    cardsData.push(cData);
+
+                    let startX, startY;
+                    card.addEventListener('mousedown', (e) => {
+                        e.preventDefault();
+                        cData.isDragging = true;
+                        isAnyDragging = true;
+
+                        startX = e.clientX;
+                        startY = e.clientY;
+
+                        // Capture the current relative position as offset for smoother drag
+                        cData.initialDragX = cData.x;
+                        cData.initialDragY = cData.y;
+
+                        card.classList.add('dragging');
+                    });
+
+                    window.addEventListener('mousemove', (e) => {
+                        if (!cData.isDragging) return;
+
+                        const dx = e.clientX - startX;
+                        const dy = e.clientY - startY;
+
+                        cData.tx = cData.initialDragX + dx;
+                        cData.ty = cData.initialDragY + dy;
+                    });
+
+                    card.addEventListener('click', (e) => {
+                        // Distinguish click from drag
+                        const moveX = Math.abs(e.clientX - startX);
+                        const moveY = Math.abs(e.clientY - startY);
+                        if (moveX < 5 && moveY < 5) {
+                            openTestimonial(t, card);
+                        }
+                    });
+
+                    window.addEventListener('mouseup', () => {
+                        if (!cData.isDragging) return;
+                        cData.isDragging = false;
+                        isAnyDragging = false;
+                        card.classList.remove('dragging');
+                    });
+
+                    field.appendChild(card);
+                    if (typeof revealObserver !== 'undefined') revealObserver.observe(card);
+                });
+
+                function animateTestimonials(time) {
+                    const fieldRect = field.getBoundingClientRect();
+                    const centerX = fieldRect.width / 2;
+                    const centerY = fieldRect.height / 2;
+
+                    cardsData.forEach(c => {
+                        if (!c.isDragging) {
+                            // 1. Update orbit angle
+                            c.angle += c.orbitSpeed;
+
+                            // 2. Base orbit position
+                            const orbitX = Math.cos(c.angle) * c.orbitRadius;
+                            const orbitY = Math.sin(c.angle) * c.orbitRadius * 0.6; // Ellipse
+
+                            // 3. Floating micro-motion
+                            const floatX = Math.sin(time * 0.001) * 20;
+                            const floatY = Math.cos(time * 0.0015) * 15;
+
+                            c.tx = orbitX + floatX;
+                            c.ty = orbitY + floatY;
+
+                            // 4. Mouse Repulsion
+                            const cardAbsX = centerX + c.x;
+                            const cardAbsY = centerY + c.y;
+                            const dx = cardAbsX - mouseX;
+                            const dy = cardAbsY - mouseY;
+                            const dist = Math.sqrt(dx * dx + dy * dy);
+                            const repelRadius = 300;
+
+                            if (dist < repelRadius && dist > 1) {
+                                const force = Math.pow(1 - dist / repelRadius, 2) * 120;
+                                c.tx += (dx / dist) * force;
+                                c.ty += (dy / dist) * force;
+                            }
+
+                            // 5. Inter-card Repulsion (Avoid Stacking)
+                            cardsData.forEach(other => {
+                                if (c === other) return;
+                                const odx = c.x - other.x;
+                                const ody = c.y - other.y;
+                                const oDist = Math.sqrt(odx * odx + ody * ody);
+                                const minSafeDist = 1500; // Distance minimum souhaitée
+
+                                if (oDist < minSafeDist && oDist > 1) {
+                                    const oForce = (1 - oDist / minSafeDist) * 70;
+                                    c.tx += (odx / oDist) * oForce;
+                                    c.ty += (ody / oDist) * oForce;
+                                }
+                            });
+                        }
+
+                        // Lerp to target
+                        const ease = c.isDragging ? 0.3 : 0.05;
+                        c.x += (c.tx - c.x) * ease;
+                        c.y += (c.ty - c.y) * ease;
+
+                        // Apply transform
+                        // transform is relative to its initial centered position if we use translate
+                        // Better: center point + offset
+                        const finalX = centerX + c.x - (c.el.offsetWidth / 2);
+                        const finalY = centerY + c.y - (c.el.offsetHeight / 2);
+
+                        const rotation = c.baseRotate + (c.isDragging ? (c.tx - c.x) * 0.1 : 0);
+
+                        c.el.style.left = `0px`;
+                        c.el.style.top = `0px`;
+                        c.el.style.transform = `translate(${finalX}px, ${finalY}px) rotate(${rotation}deg)`;
+                    });
+
+                    requestAnimationFrame(animateTestimonials);
+                }
+                requestAnimationFrame(animateTestimonials);
+
+                // Ouvre le témoignage en grand
+                function openTestimonial(t, card) {
+                    testimonialOverlay.querySelector('.overlay-quote').textContent = `"${t.quote}"`;
+                    testimonialOverlay.querySelector('.overlay-name').textContent = `${t.name} ${t.country}`;
+                    testimonialOverlay.querySelector('.overlay-role').textContent = t.role;
+                    testimonialOverlay.classList.add('open');
+                    card.classList.add('selected');
+                }
+
+                // Fermeture overlay
+                testimonialOverlay.querySelector('.overlay-close').addEventListener('click', () => {
+                    testimonialOverlay.classList.remove('open');
+                    document.querySelectorAll('.testimonial-card')
+                        .forEach(c => c.classList.remove('selected'));
+                });
+
+                testimonialOverlay.addEventListener('click', (e) => {
+                    if (e.target === testimonialOverlay) {
+                        testimonialOverlay.classList.remove('open');
+                        document.querySelectorAll('.testimonial-card')
+                            .forEach(c => c.classList.remove('selected'));
+                    }
+                });
+            }
+
+        });
+    </script>
+</body>
+
+</html>
